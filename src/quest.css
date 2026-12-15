@@ -485,9 +485,6 @@ body .water-scene__name {
 body .cv-main {
   overflow-x: clip;
 }
-body .ht-ume {
-  filter: sepia(0.8);
-}
 body .ht-st-art {
   max-width: 100%;
   object-position: left;
@@ -1061,8 +1058,61 @@ body .erga-card__kind {
   }
 }
 
-/* Keep the breadcrumb clear of the fixed sound control. */
-html.hub-page:not(.ht-mob) .ht-crumb {
-  left: var(--col);
-  bottom: auto;
+/* The heading and its introduction share one column above the scroll path. */
+.hub-page .ht-head {
+  height: auto;
+  width: 51%;
+  right: auto;
+  left: 7vw;
+}
+.hub-page .ht-head :is(.ht-crumb, .ht-word, .ht-say, .ht-lead) {
+  position: static;
+  width: auto;
+}
+.hub-page .ht-head .ht-crumb {
+  color: #795636;
+  margin-bottom: clamp(1rem, 3vh, 2.5rem);
+}
+.hub-page .ht-head .ht-word {
+  font-size: 13vw;
+  line-height: 1;
+  color: #781f29;
+}
+.hub-page .ht-head .ht-say {
+  margin: clamp(1.8rem, 5vh, 4rem) 0 1rem;
+  font-size: clamp(1.9rem, 3.1vw, 4rem);
+  line-height: 1.1;
+  text-wrap: balance;
+}
+.hub-page .ht-head .ht-lead {
+  max-width: 43ch;
+  font-size: clamp(1rem, 1.18vw, 1.5rem);
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+.hub-page.ht-mob .ht-head {
+  width: auto;
+  left: var(--gutter);
+  right: var(--gutter);
+}
+.hub-page.ht-mob .ht-head .ht-word {
+  font-size: 23vw;
+}
+.hub-page.ht-mob .ht-head .ht-say {
+  margin: 1.5rem 0 .75rem;
+}
+.hub-page .ht-blob {
+  object-fit: contain;
+  mask-image: linear-gradient(black 88%, transparent 100%);
+}
+
+.hub-page .ht-mark {
+  box-sizing: border-box;
+  padding: clamp(1rem, 2.5vw, 2.5rem);
+  border-block-start: 2px solid #b38a48;
+  background: linear-gradient(125deg, #fffaee, #f1e3c7);
+}
+.hub-page .ht-mark h2 {
+  margin: 0 0 .65em;
+  color: #781f29;
 }

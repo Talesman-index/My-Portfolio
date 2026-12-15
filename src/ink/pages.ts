@@ -254,9 +254,6 @@ function serviceList(main: HTMLElement) {
   main.querySelectorAll<HTMLElement>('.ht-tool').forEach((tool, i) => {
     const d = disciplines[i],
       url = '/skills/' + d.slug + '/'
-    const nav = main.querySelectorAll<HTMLAnchorElement>('.ht-tools a')[i]
-    nav.href = url
-    nav.textContent = d.name
     tool.querySelectorAll('a').forEach((a) => (a.href = url))
     put(tool, 'h3 a', d.name)
     put(tool, 'p', d.lead)

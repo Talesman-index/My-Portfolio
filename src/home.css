@@ -225,9 +225,6 @@ body .site-header__nav {
   padding-left: 1.25rem;
   margin: 1rem 0 1.6rem;
 }
-html:lang(fr) .ht-word {
-  font-size: 14vw;
-}
 html:lang(fr) .erga__display {
   font-size: calc(188 * var(--u));
 }
