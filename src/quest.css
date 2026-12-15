@@ -966,12 +966,9 @@ body .cv-dad__text .cv-p {
 body .cv-dad__box {
   grid-column: 7 / 13;
   justify-self: center;
-  width: min(100%, 38rem);
-  aspect-ratio: 1;
+  width: min(100%, 42rem);
+  aspect-ratio: 4 / 3;
   background: transparent;
-}
-body .cv-dad__box img {
-  mask-image: linear-gradient(#000 80%, transparent 99%);
 }
 body .cv-method {
   margin-top: clamp(4rem, 8vw, 8rem);

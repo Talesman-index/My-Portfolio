@@ -48,8 +48,7 @@
   place-items: center;
   isolation: isolate;
 }
-.career-tree:before,
-.case-emblem:before {
+.career-tree:before {
   content: '';
   position: absolute;
   inset: 0;
@@ -62,8 +61,7 @@
     radial-gradient(ellipse at 50% 35%, #fff8df, #ddc18a45);
   z-index: -1;
 }
-.career-tree:after,
-.case-emblem:after {
+.career-tree:after {
   content: '✦';
   position: absolute;
   top: 0;
@@ -168,7 +166,7 @@
   min-height: 0;
 }
 .case-page .case-hero__head {
-  right: 34vw;
+  right: var(--gutter);
 }
 .case-page .case-hero__kind {
   line-height: 1.5;
@@ -183,25 +181,7 @@
   line-height: 1.38;
   text-wrap: balance;
 }
-.case-emblem {
-  position: absolute;
-  bottom: -1px;
-  right: 7vw;
-  isolation: isolate;
-  width: min(23vw, 32svh);
-  aspect-ratio: 0.79;
-}
 
-.case-emblem:after {
-  background: var(--paper-sky);
-}
-.case-emblem {
-  background: var(--emblem) center 75%/94% 82% no-repeat;
-}
-.case-emblem:before {
-  z-index: -1;
-  background: none;
-}
 .case-page .study-jump {
   position: absolute;
   z-index: 2;
@@ -303,20 +283,6 @@
   height: 1px;
   background: var(--gold);
 }
-.case-part__head:after {
-  content: '';
-  display: block;
-  width: clamp(6rem, 11vw, 10rem);
-  aspect-ratio: 1.15;
-  margin-top: 2.2rem;
-  background: center/contain no-repeat url('/quest/compass.webp');
-}
-.case-part[data-chapter='II'] .case-part__head:after {
-  background-image: url('/quest/quill.webp');
-}
-.case-part[data-chapter='III'] .case-part__head:after {
-  background-image: url('/quest/shield.webp');
-}
 .case-page .case-part__body {
   max-width: 42rem;
 }
@@ -363,18 +329,11 @@
 }
 @media (max-width: 760px) {
   .case-page .case-hero {
-    height: max(35rem, 81svh);
-    --line: max(26rem, 61svh);
+    height: max(29rem, 68svh);
+    --line: max(20rem, 49svh);
   }
   .case-page .case-hero__head {
     right: var(--gutter);
-  }
-  .case-page .case-emblem {
-    width: min(34vw, 16svh);
-    right: 50%;
-    translate: 50% 0;
-    top: 6rem;
-    bottom: auto;
   }
   .case-page .case-hero__lede {
     font-size: 1rem;
@@ -387,15 +346,6 @@
   .case-page .case-part__head {
     position: relative;
     top: auto;
-    padding-right: 22%;
-  }
-  .case-page .case-part__head:after {
-    position: absolute;
-    right: 0;
-    top: 0;
-    width: 19%;
-    margin: 0;
-    aspect-ratio: 0.85;
   }
   .case-page .case-part__head h2 {
     font-size: clamp(2rem, 8vw, 3.1rem);
@@ -411,28 +361,11 @@
     bottom: 1.35rem;
   }
 }
-@media (prefers-reduced-motion: no-preference) {
-  .case-emblem {
-    animation: inscribe 1.25s 0.15s both;
-  }
-}
 
-@media (max-width: 760px) and (max-height: 735px) {
-  .case-page .case-emblem {
-    width: min(27vw, 13svh);
-    top: 5.4rem;
-  }
-}
-@media (max-width: 760px) and (max-height: 570px) {
-  .case-page .case-emblem {
-    display: none;
-  }
-}
 @supports (animation-timeline: view()) {
   @media (prefers-reduced-motion: no-preference) {
     .career-impact,
-    .case-part__head:after,
-    .study-results li,
+      .study-results li,
     .case-part__body h3 {
       animation: inscribe linear both;
       animation-timeline: view();

@@ -150,19 +150,6 @@ function project(main: HTMLElement, id: CaseStudyId) {
   const index = ids.indexOf(id),
     next = ids[(index + 1) % ids.length]
   const data = projects[id]
-  const emblem = [
-    'horse',
-    'keep',
-    'tower',
-    'book',
-    'compass',
-    'helm',
-    'shield',
-  ][index % 7]
-  el(main, '.case-emblem').style.setProperty(
-    '--emblem',
-    'url(/quest/' + emblem + '.webp)',
-  )
   put(main, '.study-jump', fr ? 'Découvrir le projet' : 'Explore the project')
   put(
     main,
