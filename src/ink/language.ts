@@ -24,7 +24,7 @@ export const translate = (text: string) =>
 export function localizedUrl(path: string, lang: Language = language) {
   const url = new URL(path, location.href)
   url.searchParams.set('lang', lang)
-  return url.pathname + url.search + url.hash
+  return (url.pathname.replace(/\/+$/, '') || '/') + url.search + url.hash
 }
 
 export function localize(content: DocumentFragment) {

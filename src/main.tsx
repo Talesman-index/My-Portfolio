@@ -69,7 +69,7 @@ async function render() {
     }
     content.querySelectorAll('header a,.menu a').forEach((link) => {
       link.removeAttribute('aria-current')
-      if (link.getAttribute('href') === location.pathname)
+      if (link.getAttribute('href')?.replace(/\/+$/, '') === location.pathname.replace(/\/+$/, ''))
         link.setAttribute('aria-current', 'page')
     })
     if (page.body === 'ep' && innerHeight > innerWidth) {
