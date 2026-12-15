@@ -364,7 +364,6 @@ function form(main: HTMLElement) {
 export const legacy: Record<string, string> = {
   cv: '/profile/',
   experiences: '/#experience',
-  services: '/#services',
   projects: '/portfolio/',
   'all-projects': '/portfolio/',
   ...Object.fromEntries(ids.map((id) => [id, route(id)])),
@@ -452,7 +451,11 @@ export function collections(root: DocumentFragment) {
       const title = document.createElement('span')
       title.className = 'collection-title'
       title.textContent = projects[id].title
-      link.append(img, title)
+      const arrow = document.createElement('span')
+      arrow.className = 'collection-link__arrow'
+      arrow.setAttribute('aria-hidden', 'true')
+      arrow.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>'
+      link.append(img, title, arrow)
       section.append(link)
     }
   }

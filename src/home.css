@@ -185,9 +185,13 @@ body .site-header__nav {
   padding: 1.1rem 0;
   font-size: clamp(1.15rem, 1.75vw, 2rem);
 }
-.collections a::after {
-  content: '↗';
-  margin-left: auto;
+.collection-link__arrow {
+  flex: 0 0 1em;
+  margin-inline-start: auto;
+}
+.collection-link__arrow svg {
+  display: block;
+  width: 100%;
 }
 .collections a img {
   width: 22%;
