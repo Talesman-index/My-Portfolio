@@ -127,21 +127,9 @@ function gallery(main: HTMLElement) {
     item.querySelector('a')!.href = route(id)
     put(item, 'h2', data.title)
     put(item, 'p', data.label)
-    const [cover, back, shot, land] = item.querySelectorAll('img')
-    cover.src = back.src = '/ink/erga/work/' + id + '.svg'
-    cover.alt = data.title
-    shot.src = thumb(id)
-    const style = [
-      'arximastoras',
-      'bigblue',
-      'mgm',
-      'nous',
-      'orthodontics',
-      'totos',
-    ][index % 6]
-    land.src = '/ink/erga/scene/card-' + style + '-land.webp'
-    land.parentElement!.className =
-      'erga-depth__win erga-depth__win--land erga-depth__win--land-' + style
+    put(item, 'b', ['I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI'][index])
+    put(item, 'time', String(years[index]))
+    item.querySelector('img')!.src = thumb(id)
     sample.before(item)
   })
   sample.remove()

@@ -314,9 +314,6 @@ body .menu {
 body .cv-method__step {
   rotate: -12deg;
 }
-body .erga-scene__ground .erga-scene__figure {
-  aspect-ratio: 1.2;
-}
 .archive-keep {
   position: absolute;
   top: calc(690 * var(--u));
@@ -981,4 +978,91 @@ body .cv-method {
   body .cv-dad__box {
     width: min(100%, 29rem);
   }
+}
+
+/* Suspended folios. The scene places the end of the cord at 44.4 units. */
+body .erga-scene__link {
+  --gilt: #b38a48;
+  box-sizing: border-box;
+  top: calc(44 * var(--u));
+  min-height: calc(388 * var(--u));
+  padding: calc(60 * var(--u)) 5.5% calc(26 * var(--u));
+  background: linear-gradient(110deg, #f7e8c9, #fff9ed 48%, #f4e3c2);
+  border: 1px solid #997039;
+  border-radius: 2px;
+  box-shadow: inset 0 0 0 5px #fcf2da, inset 0 0 0 6px #b38a4888,
+    0 9px 17px #43260d24;
+  transition: translate .35s ease, box-shadow .35s ease;
+}
+body .erga-card__folio {
+  display: flex;
+  opacity: 1;
+  inset: 0 6% auto;
+  align-items: center;
+  gap: 6%;
+  font: 600 clamp(11px, 15 * var(--u), 18px) var(--font-label);
+  color: #7b2028;
+  letter-spacing: .08em;
+}
+.erga-card__folio::before {
+  content: "";
+  height: 1px;
+  flex: 1;
+  background: var(--gilt);
+}
+.erga-card__folio b {
+  order: -1;
+  display: grid;
+  place-items: center;
+  width: 14%;
+  height: calc(49 * var(--u));
+  padding-bottom: calc(7 * var(--u));
+  background: linear-gradient(90deg,#751923 8%,#cca157 9% 11%,#841e29 12% 88%,#cca157 89% 91%,#751923 92%);
+  color: #ffe6ab;
+  clip-path: polygon(0 0,100% 0,100% 100%,50% 82%,0 100%);
+}
+body .erga-card__media {
+  outline: 1px solid var(--gilt);
+  outline-offset: 2px;
+}
+body .erga-card__media img {
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #261f1a;
+}
+body .erga-card__text {
+  position: relative;
+  inset: auto;
+  margin-top: calc(24 * var(--u));
+}
+body .erga-card__name {
+  color: #791e28;
+  font-size: clamp(20px, 32 * var(--u), 44px);
+}
+body .erga-card__kind {
+  font-size: clamp(11px, 13 * var(--u), 17px);
+  margin-top: .55em;
+  color: #59422e;
+  line-height: 1.35;
+}
+.erga-card__text::after {
+  content: "";
+  display: block;
+  width: 8px;
+  height: 8px;
+  margin: calc(18 * var(--u)) auto 0;
+  background: var(--gilt);
+  transform: rotate(45deg);
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  body .erga-scene__link:is(:hover,:focus-visible) {
+    translate: 0 -4px;
+    box-shadow: inset 0 0 0 5px #fcf2da, inset 0 0 0 6px #b38a48, 0 15px 24px #43260d38;
+  }
+}
+
+/* Keep the breadcrumb clear of the fixed sound control. */
+html.hub-page:not(.ht-mob) .ht-crumb {
+  left: var(--col);
+  bottom: auto;
 }

@@ -27,14 +27,6 @@ body .work-media {
     transform: scale(1.045);
   }
 }
-body .erga-card__media .erga-depth__shot {
-  left: 18.45%;
-  top: 8.67%;
-  width: 63.1%;
-  height: 49.82%;
-  object-fit: cover;
-  object-position: top;
-}
 body .case-shot img,
 body .sk-shot img {
   object-fit: contain;
