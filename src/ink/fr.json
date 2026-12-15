@@ -258,5 +258,21 @@
   "My love of medieval and Japanese aesthetics shapes the look of this portfolio, from illuminated manuscripts to Japanese ink painting.": "Ma passion pour les esthétiques médiévale et japonaise se retrouve dans ce portfolio, entre enluminures et peinture à l’encre.",
   "I’m Sacca Dafia. I design websites and digital products. For the past four years, I’ve helped teams turn complex tasks into clear, everyday interactions.": "Je suis Sacca Dafia, designer produit et web. Depuis quatre ans, je conçois des sites et des applications qui simplifient les tâches du quotidien.",
   "I’m Sacca Dafia, a product and web designer. I work on everything from public service platforms to portfolios for photographers and filmmakers.": "Je suis Sacca Dafia, designer produit et web. Je conçois aussi bien des plateformes de services publics que des portfolios de photographes et de cinéastes.",
-  "I’m Sacca Dafia, a product designer. I observe how people work to design tools that make their day easier. With Asset IQ, a technician can scan a QR code on a machine and see its maintenance history right away.": "Je suis Sacca Dafia, designer produit. J’observe comment les gens travaillent pour concevoir des outils qui leur simplifient la tâche. Avec Asset IQ, un technicien scanne le QR code d’une machine et accède aussitôt à son historique d’entretien."
+  "I’m Sacca Dafia, a product designer. I observe how people work to design tools that make their day easier. With Asset IQ, a technician can scan a QR code on a machine and see its maintenance history right away.": "Je suis Sacca Dafia, designer produit. J’observe comment les gens travaillent pour concevoir des outils qui leur simplifient la tâche. Avec Asset IQ, un technicien scanne le QR code d’une machine et accède aussitôt à son historique d’entretien.",
+  "Methodology": "Méthodologie",
+  "METHODOLOGY": "MÉTHODOLOGIE",
+  "Design Thinking in practice": "Le Design Thinking en pratique",
+  "I start by understanding how people work, then test ideas with them and refine the design based on what I learn.": "Je pars des usages réels, puis je teste mes idées avec les utilisateurs et j’affine le design à partir de leurs retours.",
+  "These five steps guide my work. What I learn in a test can send me back to rethink the problem or explore a new idea.": "Ces cinq étapes guident ma démarche. Un test peut m’amener à reformuler le problème ou à explorer une nouvelle piste.",
+  "Applied expertise": "Expertises en pratique",
+  "Empathize": "Comprendre les utilisateurs potentiels",
+  "I observe how potential users work to understand what they need, where they run into difficulties and how they adapt.": "J’observe comment les utilisateurs potentiels travaillent pour comprendre leurs besoins, les difficultés qu’ils rencontrent et la façon dont ils s’y adaptent.",
+  "Define": "Définir le problème",
+  "I look for recurring difficulties in my observations and decide which problem to tackle first.": "Je repère les difficultés qui reviennent dans mes observations et je choisis le problème à résoudre en priorité.",
+  "Ideate": "Explorer des idées",
+  "I sketch several solutions and compare how well each one addresses the problem within the project’s constraints.": "J’esquisse plusieurs pistes et je compare leur capacité à résoudre le problème dans les contraintes du projet.",
+  "Prototype": "Prototyper",
+  "I build a clickable prototype of the key journey so users can try it before development starts.": "Je crée un prototype interactif du parcours principal pour que les utilisateurs puissent l’essayer avant le développement.",
+  "Test": "Tester",
+  "I ask users to complete key tasks, watch where they hesitate and refine the prototype based on what I learn.": "Je propose des tâches concrètes aux utilisateurs, j’observe où ils hésitent et j’ajuste le prototype à partir de leurs retours."
 }

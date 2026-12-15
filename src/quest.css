@@ -1116,3 +1116,61 @@ body .erga-card__kind {
   margin: 0 0 .65em;
   color: #781f29;
 }
+
+.hub-page .ht-f02__title {
+  top: 9%;
+  font-size: clamp(2.5rem, min(7vw, 13vh), 7rem);
+}
+.hub-page .ht-tool {
+  inset: 25% var(--gutter) 8%;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) minmax(0, .8fr);
+  gap: clamp(1rem, 4vw, 5rem);
+  align-items: center;
+}
+.hub-page .ht-tool :is(.ht-f02__left, .ht-f02__right, .ht-num) {
+  position: static;
+  width: auto;
+}
+.hub-page .ht-tool .ht-tool__art {
+  position: static;
+  width: min(100%, 28rem);
+  height: min(42vh, 26rem);
+  justify-self: center;
+}
+.hub-page .ht-f02__right {
+  border-inline-start: 1px solid #b38a48;
+  padding-inline-start: 1rem;
+}
+.hub-page .ht-num {
+  display: block;
+  margin-top: 1rem;
+}
+.hub-page.ht-mob .ht-tool {
+  inset-block: 20% 5%;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr) auto auto;
+  gap: .7rem;
+  max-width: 34rem;
+  margin-inline: auto;
+}
+.hub-page.ht-mob .ht-tool .ht-tool__art {
+  grid-row: 1;
+  width: min(60%, 20rem);
+  height: 100%;
+  min-height: 0;
+  max-height: 30vh;
+}
+.hub-page.ht-mob .ht-f02__right {
+  display: block;
+}
+.hub-page.ht-mob .ht-num {
+  margin: .45rem 0 0;
+}
+
+.hub-page .ht-head .ht-word {
+  font-size: 10vw;
+}
+.hub-page.ht-mob .ht-head .ht-word {
+  font-size: 17vw;
+}

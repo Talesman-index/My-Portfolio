@@ -386,7 +386,7 @@ export function pageFor(path: string) {
   if (section === 'skills')
     return {
       html: skills,
-      title: 'Skills',
+      title: 'Methodology',
       css: 'deksiotites-BjU5m19L',
       js: 'deksiotites-BKr9hgKs',
       htmlClass: 'hub-page',
