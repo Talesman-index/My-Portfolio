@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 90 352" fill="none">
+<defs>
+ <linearGradient id="silk"><stop stop-color="#471317"/><stop offset=".18" stop-color="#8e2728"/><stop offset=".43" stop-color="#6a141a"/><stop offset=".78" stop-color="#8d2326"/><stop offset="1" stop-color="#511419"/></linearGradient>
+ <pattern id="weave" width="3" height="3" patternUnits="userSpaceOnUse"><path d="M0 0l3 3" stroke="#ffd592" stroke-opacity=".16"/></pattern>
+ <path id="cloth" d="M6 6h78v297l-39 46-39-46Z"/>
+</defs>
+<use href="#cloth" fill="url(#silk)"/><use href="#cloth" fill="url(#weave)"/>
+<path d="M11 9v292l34 40 34-40V9M15 12v287l30 35 30-35V12" stroke="#e7bc69" stroke-width="1.5"/>
+<path d="M3 9H87" stroke="#573213" stroke-width="7"/><path d="M3 7H87" stroke="#e6be77" stroke-width="3"/>
+<g fill="#f2d598"><path d="M45 24l5 13 13 5-13 5-5 13-5-13-13-5 13-5zM45 277l4 12 11 5-11 4-4 14-4-14-11-4 11-5z"/></g>
+</svg>

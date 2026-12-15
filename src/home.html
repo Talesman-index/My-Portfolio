@@ -1,0 +1,357 @@
+
+<header class="site-header">
+<a aria-label="Sacca Dafia, home" class="site-header__logo" href="/"><span class="brand-mark" aria-hidden="true"></span></a>
+<nav aria-label="Main menu" class="site-header__nav">
+<a href="/">Home</a>
+<a href="/portfolio/">Work</a>
+<a href="/profile/">Profile</a>
+<a href="/skills/">Skills</a>
+<a href="/#services">Services</a>
+<a href="/#experience">Experience</a>
+<a class="btn btn--sm ink-btn" href="/contact/"><span class="ink-btn__label">Contact</span></a>
+</nav>
+</header>
+<button aria-controls="menu" aria-expanded="false" aria-label="Open menu" class="burger" type="button">
+<svg aria-hidden="true" class="burger__ink" viewBox="0 0 36 24"><path class="burger__stroke burger__stroke--a" d="M1 8C9 6.5 22 6.6 34.4 7.3Q35.6 7.4 35.6 8.3Q35.6 9.2 34.4 9.2C22 9.7 9 10 1.4 9.9Q.1 9.8.1 8.9Q.1 8.1 1 8Z"></path><path class="burger__stroke burger__stroke--b" d="M12 15.6C19 14.8 26 14.9 34.5 15.4Q35.6 15.5 35.6 16.3Q35.6 17.1 34.5 17.1C26 17.6 19 17.6 12.2 17.4Q11 17.3 11 16.5Q11 15.7 12 15.6Z"></path></svg>
+</button>
+<div aria-label="Menu" aria-modal="true" class="menu" hidden="" id="menu" role="dialog">
+<canvas aria-hidden="true" class="menu__ink"></canvas>
+<div class="menu__body">
+<nav aria-label="Main menu" class="menu__nav">
+<a aria-current="page" class="menu__link" href="/"><span class="menu__word">Home</span></a>
+<a class="menu__link" href="/portfolio/"><span class="menu__word">Work</span></a>
+<a class="menu__link" href="/profile/"><span class="menu__word">Profile</span></a>
+<a class="menu__link" href="/#experience"><span class="menu__word">Experience</span></a>
+<a class="menu__link" href="/#services"><span class="menu__word">Services</span></a>
+<a class="menu__link" href="/skills/"><span class="menu__word">Skills</span></a>
+</nav>
+<div class="menu__foot">
+<a class="btn ink-btn btn--paper menu__cta" href="/contact/"><span class="ink-btn__label">Contact</span></a>
+<a class="menu__mail link" href="mailto:dafiashalom@gmail.com">dafiashalom@gmail.com</a>
+</div>
+</div>
+</div>
+<main id="top">
+<section class="hero">
+<div aria-hidden="true" class="scene">
+<div class="plane plane--sky" data-depth="4"></div>
+<div class="plane" data-depth="8"><img alt="" class="scene-img" src="/ink/scene/far.webp"/></div>
+<div class="plane" data-depth="11"><div class="hero__word" data-brand>Talesman <span class="hero__craft">Webcraft</span></div></div>
+<div class="plane" data-depth="14"><img alt="" class="scene-img realm" src="/quest/realm.webp"/><div class="mist mist--high"></div></div>
+<div class="plane scene__leaves scene__leaves--back" data-depth="18"></div>
+<div class="plane" data-depth="22">
+<img alt="" class="scene-img scene-img--left" src="/quest/realm.webp"/>
+<img alt="" class="scene-img scene-img--right" src="/quest/realm.webp"/>
+<div class="mist mist--low"></div>
+</div>
+<div class="plane" data-depth="28">
+<img alt="" class="scene-img scene-img--rock" src="/ink/scene/rock.webp"/>
+<div class="scene__char">
+<img alt="" class="is-closed" height="1404" src="/quest/closed.webp" width="1286"/>
+<img alt="" class="is-open" height="1404" src="/quest/open.webp" width="1286"/>
+</div>
+</div>
+<div class="plane" data-depth="36"><div class="mist mist--ground"></div><div class="mist mist--hero"></div></div>
+<div class="plane scene__leaves scene__leaves--front" data-depth="46"></div>
+<div class="plane" data-depth="58"><img alt="" class="scene-img scene-img--branch" src="/quest/quill.webp"/></div>
+<div class="scene__fog"></div>
+<div class="scene__grain"></div>
+<div class="scene__melt"></div>
+</div>
+<div class="quest-map" aria-hidden="true">
+  <div class="quest-border"></div>
+  <div class="quest-sheet">
+    <svg viewBox="0 0 600 268" fill="none" stroke="#76522c" stroke-linejoin="round" stroke-linecap="round">
+      <defs>
+        <g id="fir"><path d="M0 0v-9m-8 4 5-8h-3l5-7h-3l4-10 4 10H1l5 7H3l5 8Z" fill="#ccb689"/><path d="m0-19-4 9m4-4-3 8"/></g>
+        <g id="grove"><use href="#fir" x="-12" y="3"/><use href="#fir" y="-8"/><use href="#fir" x="11" y="6"/></g>
+        <g id="peak"><path d="m-35 0 18-17 5-10L0-43l9 19 18 19 8 4" fill="#f2e8d2"/><path d="m-13-25 9-4 3 5 3-5 9 8M0-42l-7 18-6 9m3-1-14 13m17-14L-18-5m13-8-8 9"/></g>
+        <path id="trail" pathLength="1" d="M85 173C97 123 195 165 209 111S117 63 170 32S392 26 408 60 340 135 393 161 505 174 513 115"/>
+      </defs>
+      <g class="quest-land" opacity=".76">
+        <g stroke-width=".6" opacity=".5">
+          <path d="M3 163Q66 114 133 121T214 66M6 156Q66 106 131 116T211 56M380 227Q364 174 435 187T586 144M383 238Q355 169 434 181T588 135"/>
+          <path d="M195 260Q203 210 267 231T372 204M189 260Q200 202 264 224T369 195"/>
+        </g>
+        <g transform="translate(303 132)" stroke="#b99153" opacity=".65">
+          <circle class="quest-dial" r="95" stroke-dasharray="1 4" stroke-width="4"/><circle r="91" stroke-width=".6"/>
+          <path d="M0-105V105M-105 0H105M-76-76 76 76M-76 76 76-76" stroke-width=".5"/>
+        </g>
+        <use href="#peak" x="82" y="95"/><use href="#peak" x="129" y="103"/><use href="#peak" transform="translate(109 106) scale(1.45)"/>
+        <use href="#grove" x="49" y="126"/><use href="#grove" x="143" y="215"/><use href="#grove" x="174" y="209"/>
+        <use href="#grove" x="445" y="118"/><use href="#grove" x="559" y="161"/>
+        <use href="#peak" x="418" y="232"/><use href="#peak" x="475" y="234"/><use href="#peak" transform="translate(446 237) scale(1.24)"/>
+        <path d="M4 185q35-10 56 6t59 0m-110 0q25-9 48 5t64 0M482 119q23-9 62-5l34-4m-81 12 62-4"/>
+      </g>
+      <image class="quest-destination" href="/quest/keep.webp" x="450" y="-11" width="133" height="133"/>
+      <use href="#trail" stroke="#ad8b58" stroke-dasharray=".003 .01" stroke-width="2"/>
+      <use href="#trail" class="quest-route" stroke="#821928" stroke-width="3"/>
+      <g class="quest-marker">
+        <g class="rider-trail" fill="#af7334" stroke="none">
+          <circle cx="-21" cy="-2" r="2"/><circle cx="-19" cy="-4" r="1.6"/><circle cx="-22" cy="0" r="1.3"/>
+        </g>
+        <g class="quest-rider" stroke="#491e18" fill="#491e18">
+          <path d="M-11-14Q-21-20-24-9L-29-6Q-21-5-17-10L-12-11Z"/>
+          <g fill="none" stroke-width="3">
+            <path class="stride" d="M-10-11l-4 5-7 5M9-12l7 2 5 7"/>
+            <path class="stride" d="M-10-11l1 6 6 4M9-12l-2 6-6 5"/>
+          </g>
+          <path d="M-13-15Q-9-19 0-16Q6-14 12-23L16-27V-23L23-17 21-14 15-16Q13-7 6-8L-6-9Q-17-6-13-15Z"/>
+          <path d="M-3-27Q-14-35-29-24L-23-24-29-19Q-13-22-5-16Z" fill="#941c29" stroke="#781c23"/>
+          <path d="M-5-16L-3-27 3-28 5-22 12-21 11-19 3-20 2-16 6-14 4-7H1L2-13-5-14Z"/>
+          <path d="M-3-29Q-4-36 3-34L6-31 4-28Z" fill="#a17839"/>
+          <path d="M0-32H5M-8-15l6 5 4-4" stroke="#ffda87" fill="none"/>
+          <path d="M8-15L14-48" stroke-width="1.3"/>
+          <path d="M14-47Q7-51-4-47L-11-49-6-44-13-40Q-1-38 12-40Z" fill="#901927" stroke="#761626"/>
+          <path d="M5-47l1 3 3 1-3 1-1 2-1-2-3-1 3-1Z" fill="#ffdc86" stroke="none"/>
+        </g>
+      </g>
+      <circle cx="85" cy="173" r="5" fill="#821928"/>
+      <g transform="translate(513 115)" stroke="#a3651c">
+        <circle class="arrival-ring" r="21"/><circle class="arrival-ring" r="28"/>
+      </g>
+      <path class="quest-star" fill="#e3b652" d="M513 99l4 12 11 4-11 4-4 12-4-12-11-4 11-4Z"/>
+      <image href="/quest/helm.webp" x="238" y="57" width="124" height="149" class="quest-crest"/>
+      <path class="quest-rim" pathLength="1" stroke="#ab7636" stroke-width="2" d="M300 47Q274 60 230 58v62q0 62 70 100 70-38 70-100V58Q326 60 300 47Z"/>
+    </svg>
+    <div class="quest-caption">
+    <p>The knight’s quest</p>
+    <span>Talesman Webcraft</span></div>
+  </div>
+</div>
+<button class="intro__skip" type="button">Skip <svg aria-hidden="true" class="icon" style="width:1.1em;height:1.1em" viewBox="0 0 24 24"><path d="m6 17 5-5-5-5"></path><path d="m13 17 5-5-5-5"></path></svg></button>
+<div class="hero__inner">
+<p class="hero__label label">Sacca Dafia · Product &amp; Web Designer</p>
+<h1 class="hero__title">A quest for simpler interfaces</h1>
+<p class="hero__lead">I’m Sacca Dafia. I design websites and digital products in Benin. For the past four years, I’ve helped teams turn complex tasks into clear, everyday interactions.</p>
+<div class="hero__actions">
+<a class="btn ink-btn" href="/contact/"><span class="ink-btn__label">Let's talk</span><span class="ink-btn__icon"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span></a>
+</div>
+</div>
+<ul class="hero__tags">
+<li style="--ax:17;--ay:30;--sw:175;--tx:47.5;--pt:12.5"><span class="tag"><img alt="" decoding="async" height="710" src="/quest/banner.svg" width="175"/><span class="tag__text">Product design</span></span></li>
+<li style="--ax:36;--ay:30;--sw:170;--tx:49.4;--pt:36.4"><span class="tag"><img alt="" decoding="async" height="643" src="/quest/banner.svg" width="170"/><span class="tag__text">UI/UX design</span></span></li>
+<li style="--ax:55;--ay:30;--sw:172;--tx:48.6;--pt:33.8"><span class="tag"><img alt="" decoding="async" height="715" src="/quest/banner.svg" width="172"/><span class="tag__text">Web design</span></span></li>
+<li style="--ax:74;--ay:30;--sw:167;--tx:48.4;--pt:26.9"><span class="tag"><img alt="" decoding="async" height="577" src="/quest/banner.svg" width="167"/><span class="tag__text">Design systems</span></span></li>
+</ul>
+</section>
+<section class="folio about-me" id="about"><div class="chapter-mark" aria-hidden="true"><span>I</span></div>
+<span class="folio-art about-quill" aria-hidden="true"><img src="/quest/quill.webp" alt="" decoding="async" loading="lazy"></span>
+<span class="folio-art about-bloom" aria-hidden="true"><img src="/quest/shield.webp" alt="" decoding="async" loading="lazy"></span>
+<figure class="portrait"><img loading="lazy" src="/imgs/hero_image.png" alt="Sacca Dafia"></figure>
+<div><h2>About me</h2><p>I’m Sacca Dafia, a product designer based in Benin. I start with the everyday tasks people need to get done. On Asset IQ, that meant giving technicians access to a machine’s maintenance history with a single QR code scan.</p><p>I love the gold details in medieval manuscripts and the fluid brushstrokes of Japanese ink painting. You’ll find both in this portfolio, from the embroidered ribbons to the misty landscapes.</p><a class="link" href="/profile/">View profile</a></div>
+<figure class="workspace"><img loading="lazy" src="/imgs/vibe_coding_setup.jpg" alt="My workspace"><figcaption>@misterthobis</figcaption></figure>
+</section>
+<section aria-labelledby="works-title" class="works" id="erga">
+<header class="chapter">
+<h2 class="chapter__title" id="works-title">Selected quests</h2>
+<p class="chapter__intro">From a photographer’s portfolio to a national platform for pilgrims, each project starts with the people who will use it.</p>
+<div aria-hidden="true" class="pond">
+<img alt="" class="pond__water" decoding="async" height="232" loading="lazy" src="/ink/works/pond-band.webp" width="1800"/>
+<div class="pond__reflection"><span>✦</span></div>
+<div class="pond__branch"><img alt="" decoding="async" height="1163" loading="lazy" src="/quest/scroll.webp" width="1016"/></div>
+</div>
+</header>
+<div class="grove">
+<article aria-labelledby="work-bigblue" class="passage passage--r" id="quest-thobix">
+<div class="passage__stage">
+<div class="quest-ribbon" aria-hidden="true"></div>
+<div class="work-card">
+<span aria-hidden="true" class="work-card__rule work-card__rule--t"></span><span aria-hidden="true" class="work-card__rule work-card__rule--b"></span><span aria-hidden="true" class="work-card__rule work-card__rule--l"></span><span aria-hidden="true" class="work-card__rule work-card__rule--r"></span><span aria-hidden="true" class="work-card__rule work-card__rule--m"></span>
+<a class="work-media work-media--mock" href="/portfolio/thobix/" tabindex="-1">
+<img alt="Thobix Eclou" decoding="async" height="1000" loading="lazy" src="/imgs/thobix.png" width="1600"/>
+</a>
+<div class="work-info">
+<div class="work-info__head"><svg aria-hidden="true" class="icon work-info__icon" viewBox="0 0 24 24"><path d="M2 20v-8a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v8"></path><path d="M4 10V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v4"></path><path d="M12 4v6"></path><path d="M2 18h20"></path></svg><p class="label work-info__kind">Photography · Art direction</p></div>
+<h3 class="work-info__title" id="work-bigblue"><a href="/portfolio/thobix/">Thobix Eclou</a></h3>
+<p class="work-info__desc">A portfolio for photographer and art director Thobix Eclou. A viewfinder and spatial audio invite visitors to explore the photographs at their own pace.</p>
+<ul class="work-info__tags"><li>UI/UX design</li><li>Figma</li><li>Art direction</li></ul>
+</div>
+<a class="work-card__cta ink-btn" href="/portfolio/thobix/"><span class="ink-btn__label">The project's story</span><span class="ink-btn__icon"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span></a>
+</div>
+
+</div>
+</article>
+<article aria-labelledby="work-arximastoras" class="passage passage--l" id="quest-asset-iq">
+<div class="passage__stage">
+<div class="quest-ribbon" aria-hidden="true"></div>
+<div class="work-card">
+<span aria-hidden="true" class="work-card__rule work-card__rule--t"></span><span aria-hidden="true" class="work-card__rule work-card__rule--b"></span><span aria-hidden="true" class="work-card__rule work-card__rule--l"></span><span aria-hidden="true" class="work-card__rule work-card__rule--r"></span><span aria-hidden="true" class="work-card__rule work-card__rule--m"></span>
+<a class="work-media work-media--mock" href="/portfolio/asset-iq/" tabindex="-1">
+<img alt="Asset IQ" decoding="async" height="1000" loading="lazy" src="/imgs/assetiQ/cover_Asset.jpg" width="1600"/>
+</a>
+<div class="work-info">
+<div class="work-info__head"><svg aria-hidden="true" class="icon work-info__icon" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"></path></svg><p class="label work-info__kind">B2B · SaaS</p></div>
+<h3 class="work-info__title" id="work-arximastoras"><a href="/portfolio/asset-iq/">Asset IQ</a></h3>
+<p class="work-info__desc">A single place for teams to track equipment across sites. Scanning a QR code brings up an asset’s location, history and next maintenance date.</p>
+<ul class="work-info__tags"><li>UI/UX design</li><li>Figma</li><li>Design systems</li></ul>
+</div>
+<a class="work-card__cta ink-btn" href="/portfolio/asset-iq/"><span class="ink-btn__label">The project's story</span><span class="ink-btn__icon"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span></a>
+</div>
+
+</div>
+</article>
+<article aria-labelledby="work-mgm" class="passage passage--r" id="quest-ehadj">
+<div class="passage__stage">
+<div class="quest-ribbon" aria-hidden="true"></div>
+<div class="work-card">
+<span aria-hidden="true" class="work-card__rule work-card__rule--t"></span><span aria-hidden="true" class="work-card__rule work-card__rule--b"></span><span aria-hidden="true" class="work-card__rule work-card__rule--l"></span><span aria-hidden="true" class="work-card__rule work-card__rule--r"></span><span aria-hidden="true" class="work-card__rule work-card__rule--m"></span>
+<a class="work-media work-media--mock" href="/portfolio/ehadj/" tabindex="-1">
+<img alt="eHadj" decoding="async" height="1000" loading="lazy" src="/imgs/ehadj/cover_Ehadj.jpg" width="1600"/>
+</a>
+<div class="work-info">
+<div class="work-info__head"><svg aria-hidden="true" class="icon work-info__icon" viewBox="0 0 24 24"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path><path d="M7 2v20"></path><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path></svg><p class="label work-info__kind">Public services · Benin</p></div>
+<h3 class="work-info__title" id="work-mgm"><a href="/portfolio/ehadj/">eHadj</a></h3>
+<p class="work-info__desc">A shared platform for pilgrimage agencies and ministries in Benin. Teams can register pilgrims, check documents and follow quotas throughout the Hajj season.</p>
+<ul class="work-info__tags"><li>UI/UX design</li><li>Figma</li><li>Workflows</li></ul>
+</div>
+<a class="work-card__cta ink-btn" href="/portfolio/ehadj/"><span class="ink-btn__label">The project's story</span><span class="ink-btn__icon"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span></a>
+</div>
+
+</div>
+</article>
+</div>
+<div class="folio collections"><div class="chapter-mark" aria-hidden="true"><span>II</span></div><section id="products-saas"><span class="folio-art collection-scene" aria-hidden="true"><img src="/quest/keep.webp" alt="" decoding="async" loading="lazy"></span><h2>Products &amp; SaaS</h2></section><section id="featured-works"><span class="folio-art collection-scene" aria-hidden="true"><img src="/quest/tower.webp" alt="" decoding="async" loading="lazy"></span><h2>Featured work</h2></section></div>
+<div class="works__foot">
+<a class="btn ink-btn" href="/portfolio/"><span class="ink-btn__label">All work</span><span class="ink-btn__icon"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span></a>
+</div>
+</section>
+<section class="folio offers" id="services"><div class="chapter-mark" aria-hidden="true"><span>III</span></div><div class="folio-heading"><h2>Services &amp; offers</h2><a class="link" href="https://calendly.com/dafiashalom/30min">Book a call</a></div><details><summary><span class="folio-art offer-tool" aria-hidden="true"><img src="/quest/compass.webp" alt="" decoding="async" loading="lazy"></span><small>01</small><span class="offer-name">SaaS &amp; Platform Design</span></summary><div><p>Complex web application architectures, data-dense dashboards, and modular Figma Design Systems.</p><ul><li>Multi-tenant user journeys</li><li>Figma Design System with Tokens</li><li>UI Component Specs &amp; States</li></ul><a class="link" href="/skills/design-systems/">Explore</a></div></details>
+<details><summary><span class="folio-art offer-tool" aria-hidden="true"><img src="/quest/quill.webp" alt="" decoding="async" loading="lazy"></span><small>02</small><span class="offer-name">UX Audit &amp; Conversion</span></summary><div><p>Deep heuristic evaluation, friction point mapping, and prioritized quick-win conversion optimization roadmap.</p><ul><li>Full Heuristic UX Review</li><li>Friction &amp; Bottleneck Mapping</li><li>Prioritized CRO Action Plan</li></ul><a class="link" href="/skills/ui-ux-design/">Explore</a></div></details>
+<details><summary><span class="folio-art offer-tool" aria-hidden="true"><img src="/quest/scroll.webp" alt="" decoding="async" loading="lazy"></span><small>03</small><span class="offer-name">Product Strategy &amp; PRDs</span></summary><div><p>Strategic requirement scoping, detailed PRD authoring, functional API specs, and complete QA supervision.</p><ul><li>Complete PRD Documentation</li><li>Functional &amp; API Specifications</li><li>QA Recipe &amp; Validation Checklist</li></ul><a class="link" href="/skills/product-design/">Explore</a></div></details>
+<details><summary><span class="folio-art offer-tool" aria-hidden="true"><img src="/quest/shield.webp" alt="" decoding="async" loading="lazy"></span><small>04</small><span class="offer-name">Design &amp; Vibe Coding</span></summary><div><p>High-end web art direction, editorial showcase sites, and rapid production-ready React/Vite prototyping.</p><ul><li>Web Art Direction &amp; Micro-animations</li><li>Production-grade React/Vite Prototypes</li><li>Brand Identity &amp; Showcase Sites</li></ul><a class="link" href="/skills/web-design/">Explore</a></div></details>
+</section>
+<section aria-labelledby="skills-title" class="skills" id="skills">
+<div class="skills__inner">
+<div class="skills__lead">
+<h2 class="skills__title" id="skills-title">How I design digital products</h2>
+<p class="skills__intro">I map the steps people take today, sketch a shorter route and test it in Figma. During development, I review the working interface with engineers, down to the last screen.</p>
+<div aria-hidden="true" class="ripple">
+<div class="ripple__water">
+<img alt="" class="ripple__ring" decoding="async" height="301" loading="lazy" src="/ink/works/ripple-1.webp" width="875"/>
+<img alt="" class="ripple__ring" decoding="async" height="301" loading="lazy" src="/ink/works/ripple-2.webp" width="875"/>
+<img alt="" class="ripple__ring" decoding="async" height="301" loading="lazy" src="/ink/works/ripple-3.webp" width="875"/>
+</div>
+<ol class="ripple__steps"><li>RESEARCH</li><li>FIGMA</li><li>DELIVERY</li></ol>
+</div>
+</div>
+<ul class="skills__list">
+<li class="skill link-host">
+<span aria-hidden="true" class="skill__rule"></span>
+<h3 class="skill__title">Product design</h3>
+<p class="skill__text">I work with teams to decide what to build first, from the first user journey to the screens needed for launch.</p>
+<a class="skill__link link" href="/skills/product-design/">Explore services<svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+</li>
+<li class="skill link-host">
+<span aria-hidden="true" class="skill__rule"></span>
+<h3 class="skill__title">UI/UX design</h3>
+<p class="skill__text">I turn interviews and observations into wireframes, then test the most important interactions in a clickable prototype.</p>
+<a class="skill__link link" href="/skills/ui-ux-design/">Explore services<svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+</li>
+<li class="skill link-host">
+<span aria-hidden="true" class="skill__rule"></span>
+<h3 class="skill__title">Web design</h3>
+<p class="skill__text">I design responsive websites around the content, from the rhythm of a photography portfolio to the navigation of a service site.</p>
+<a class="skill__link link" href="/skills/web-design/">Explore services<svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+</li>
+<li class="skill link-host">
+<span aria-hidden="true" class="skill__rule"></span>
+<h3 class="skill__title">Design systems</h3>
+<p class="skill__text">I document components, tokens and interaction states in Figma so designers and engineers can build consistent interfaces.</p>
+<a class="skill__link link" href="/skills/design-systems/">Explore services<svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></a>
+</li>
+</ul>
+<span aria-hidden="true" class="skills__end"></span>
+</div>
+</section>
+<section class="folio career" id="experience"><div class="chapter-mark" aria-hidden="true"><span>IV</span></div><div class="folio-heading"><h2>Experience</h2><a class="link" href="/sacca_dafia-cv.pdf" download>Download CV</a></div><article><div><p class="label">OCT 2025 – MAY 2026</p><h3>Cactuce</h3><p>Product Designer</p><span class="folio-art career-tree" aria-hidden="true"><img src="/quest/keep.webp" alt="" decoding="async" loading="lazy"></span><div class="career-impact"><strong>−90%</strong><span>fewer file errors, with no duplicates</span></div></div><div><p>Lead Product Designer in charge of optimizing user journeys and eliminating operational friction for national logistics (eHadj) and asset telemetry (Asset IQ).</p><p>Designed end-to-end user flows for 30+ government agencies and health/bank gateways, establishing Figma Tokens &amp; modular UI architecture.</p><p>Supervised complete QA recipe process, accessibility audits, and field usability testing on mobile devices.</p></div></article>
+<article><div><p class="label">FEB 2024 – SEP 2025</p><h3>Trellix</h3><p>Lead Product Designer</p><span class="folio-art career-tree" aria-hidden="true"><img src="/quest/horse.webp" alt="" decoding="async" loading="lazy"></span><div class="career-impact"><strong>+50%</strong><span>faster development</span></div></div><div><p>Led design operations and product strategy, translating business objectives into high-performing SaaS interfaces.</p><p>Authored complete PRDs, API functional specifications, and led comprehensive user research &amp; heuristic evaluation sprints.</p><p>Established rigorous dev-handoff protocols and design tokens, boosting engineering delivery speed by +50%.</p></div></article>
+<article><div><p class="label">AUG 2022 – FEB 2024</p><h3>Creafix</h3><p>Web Designer</p><span class="folio-art career-tree" aria-hidden="true"><img src="/quest/tower.webp" alt="" decoding="async" loading="lazy"></span><div class="career-impact"><strong>15+</strong><span>websites and online stores delivered</span></div></div><div><p>Crafted high-end responsive websites, custom e-commerce experiences, and brand visual systems for 15+ clients.</p><p>Spearheaded web art direction, editorial typography, 60fps micro-animations, and multi-device responsive layouts.</p><p>Created marketing campaign assets, promotional landing pages, and optimized conversion funnels.</p></div></article>
+</section>
+<section aria-labelledby="profile-title" class="profile" id="profil">
+<canvas aria-hidden="true" class="profile__wash"></canvas>
+<div class="profile__panel">
+<div aria-hidden="true" class="profile__art">
+<div class="profile__tree">
+<img alt="" class="profile__tree-img" decoding="async" height="1254" loading="lazy" src="/quest/keep.webp" width="1254"/>
+<div class="profile__sitter">
+<img alt="" class="profile__char" decoding="async" height="494" loading="lazy" src="/quest/closed.webp" width="532"/>
+<img alt="" class="profile__char profile__char--open" decoding="async" height="494" loading="lazy" src="/quest/open.webp" width="532"/>
+</div>
+<div class="profile__petals"></div>
+</div>
+</div>
+<div class="profile__text">
+<p class="profile__eyebrow">Sacca Dafia · Benin</p>
+<h2 class="profile__title" id="profile-title">Product &amp; Web Designer</h2>
+<p class="profile__body">I design tools for people managing real-world operations. On Asset IQ, that means finding equipment across sites. On eHadj, it means keeping a pilgrim’s registration in sync across agencies.</p>
+<span aria-hidden="true" class="profile__rule"></span>
+<ul class="profile__figures">
+<li><span class="profile__num">4+</span><span class="profile__cap">YEARS</span></li>
+<li><span class="profile__num">11<span class="profile__plus">+</span></span><span class="profile__cap">PROJECTS</span></li>
+</ul>
+<p class="profile__clients">I also work with photographers and creative teams on websites where typography, motion and sound shape the experience.</p>
+<a class="btn ink-btn profile__btn" href="/profile/"><span class="ink-btn__label">My résumé</span><span class="ink-btn__icon"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span></a>
+</div>
+</div>
+</section>
+<section aria-labelledby="contact-title" class="contact" id="contact">
+<div aria-hidden="true" class="contact__bleed"></div>
+<div class="contact__text">
+<h2 class="contact__title" id="contact-title">What’s your next quest?</h2>
+<p class="contact__body">Have a product in mind or a website to rethink? Tell me what you’re working on.</p>
+<a class="btn ink-btn btn--paper contact__btn" href="/contact/"><span class="ink-btn__label">Let's talk</span><span class="ink-btn__icon"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg></span></a>
+</div>
+<div aria-hidden="true" class="contact__lake">
+<picture><source media="(max-width: 599px)" srcset="/ink/contact/lake-m.webp">
+<img alt="" class="contact__plate" decoding="async" height="1340" loading="lazy" src="/ink/contact/lake-d.webp" width="2400"/>
+</picture>
+<span class="contact__glow"></span>
+<div class="contact__twig"><img alt="" decoding="async" height="761" loading="lazy" src="/quest/tower.webp" width="816"/></div>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="site-footer__inner">
+<div class="site-footer__brand">
+<div class="site-footer__id">
+<a aria-label="Sacca Dafia, home" class="site-footer__logo" href="/"><span class="brand-mark" aria-hidden="true"></span></a>
+<p class="site-footer__line">Sacca Dafia · Product &amp; Web Designer</p>
+</div>
+<div class="site-footer__reach">
+<a class="site-footer__mail link" href="mailto:dafiashalom@gmail.com">dafiashalom@gmail.com</a>
+<ul aria-label="Social media" class="site-footer__social">
+<li><a aria-label="Sacca Dafia on LinkedIn" href="https://www.linkedin.com/in/dafia-s-860290218/" rel="noopener" target="_blank"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect height="12" width="4" x="2" y="9"></rect><circle cx="4" cy="4" r="2"></circle></svg></a></li>
+</ul>
+</div>
+</div>
+<nav aria-label="Footer navigation" class="site-footer__nav">
+<div class="site-footer__col">
+<p class="site-footer__label">PAGES</p>
+<ul>
+<li><a href="/portfolio/">Work</a></li>
+<li><a href="/profile/">Profile</a></li>
+<li><a href="/#experience">Experience</a></li><li><a href="/#services">Services</a></li><li><a href="/#products-saas">Products &amp; SaaS</a></li><li><a href="/#featured-works">Featured work</a></li>
+<li><a href="/skills/">Skills</a></li>
+<li><a href="/contact/">Contact</a></li>
+</ul>
+</div>
+<div class="site-footer__col">
+<p class="site-footer__label">SKILLS</p>
+<ul>
+<li><a href="/skills/product-design/">Product design</a></li>
+<li><a href="/skills/ui-ux-design/">UI/UX design</a></li>
+<li><a href="/skills/web-design/">Web design</a></li>
+<li><a href="/skills/design-systems/">Design systems</a></li>
+</ul>
+</div>
+</nav>
+</div>
+<div class="site-footer__legal">
+<ul class="site-footer__small">
+<li>© 2026 Sacca Dafia</li>
+</ul>
+<a class="site-footer__credit link" href="/">Talesman Webcraft</a>
+</div>
+</footer>
+<div aria-hidden="true" class="page-leaves"></div>

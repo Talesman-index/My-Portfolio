@@ -52,5 +52,23 @@
         }
       ]
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/portfolio/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/profile/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/skills/:path*",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/contact/:path*",
+      "destination": "/index.html"
+    }
   ]
 }

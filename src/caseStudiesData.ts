@@ -493,6 +493,7 @@ export const caseStudiesData: Record<'en' | 'fr', Record<CaseStudyId, CaseStudyD
       contextTitle: "Operational data fragmentation.",
       challenge: "Transform a passive inventory into an active decision-making tool. The UX challenge: allow field operators to capture reliable information without friction.",
       challengeTitle: "Designing for friction-free data input.",
+      contextImg: "/imgs/assetiQ/tech2.jpg",
       challengeImg: "/imgs/assetiQ/military2.jpg",
       solution: "AssetIQ centralizes the full lifecycle of assets. Each piece of equipment gets a unique digital identity (QR Code), merging physical inventory with an active maintenance log.",
       solutionTitle: "End-to-end asset tracking and QR code integration.",

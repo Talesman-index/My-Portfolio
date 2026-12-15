@@ -1,0 +1,7 @@
+Reference: https://d-a-d.gr/en/
+Source of the theme scripts, styles, fonts and scenery: https://d-a-d.gr/wp-content/themes/dad-portfolio/dist/
+The markup in src/home.html and src/ink/ adapts the home, portfolio, profile, contact, skills, UI/UX design and Big Blue project pages.
+Portfolio cards use local project covers and the decorative landscape layers from the reference.
+Local changes include asset paths, portfolio content, navigation, and illustrated portraits (scene/open.webp and scene/closed.webp) generated from Sacca Dafia's photo.
+No permission for redistribution of the reference theme or illustrations has been verified. Check licensing before publishing.
+The knight portraits, medieval landscape and objects in /quest are new AI-generated illustrations. The banner is custom SVG artwork. Cinzel and Cormorant Garamond are distributed with their font licenses.

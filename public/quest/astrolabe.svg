@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-150 -150 300 300" fill="none" stroke="#e9c27d">
+<defs>
+ <g id="star"><path fill="#fce2a6" d="M0-149 4-132 13-126 4-121 0-107-4-121-13-126-4-132Z"/><path d="M-23-123-12-115 0-107 12-115 23-123"/></g>
+ <g id="point"><path d="M0-137 5-126 0-112-5-126Z"/><circle cy="-126" r="2" fill="#edc77d"/></g>
+ <g id="arc"><use href="#star"/><use href="#point" transform="rotate(45)"/><path d="M0-97V-115M-8-108-4-103 0-100 4-103 8-108"/></g>
+</defs>
+<circle r="126"/><circle r="120" stroke-dasharray="1 4" stroke-width="4"/><circle r="110"/><circle r="106" stroke-width=".6"/>
+<use href="#arc"/><use href="#arc" transform="rotate(90)"/><use href="#arc" transform="rotate(180)"/><use href="#arc" transform="rotate(270)"/>
+</svg>
