@@ -1106,12 +1106,6 @@ body .erga-card__kind {
   mask-image: linear-gradient(black 88%, transparent 100%);
 }
 
-.hub-page .ht-mark {
-  box-sizing: border-box;
-  padding: clamp(1rem, 2.5vw, 2.5rem);
-  border-block-start: 2px solid #b38a48;
-  background: linear-gradient(125deg, #fffaee, #f1e3c7);
-}
 .hub-page .ht-mark h2 {
   margin: 0 0 .65em;
   color: #781f29;

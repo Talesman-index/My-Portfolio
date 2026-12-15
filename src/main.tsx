@@ -88,6 +88,7 @@ async function render() {
   await Promise.all(css)
   root.replaceWith(content)
   initMusic(fr)
+  initBackToTop()
   const map = document.querySelector<HTMLElement>('.quest-map')
   if (map && document.documentElement.classList.contains('intro-on')) {
     prepareQuest(map)
@@ -124,4 +125,35 @@ async function render() {
   }
   document.body.append(motion)
 }
+function initBackToTop() {
+  const button = document.createElement('button')
+  const label = fr ? 'Retour en haut' : 'Back to top'
+  button.type = 'button'
+  button.className = 'back-to-top'
+  button.setAttribute('aria-label', label)
+  button.title = label
+  button.hidden = true
+  const arrow = document.createElement('span')
+  arrow.setAttribute('aria-hidden', 'true')
+  button.append(arrow)
+  document.body.append(button)
+
+  const updateVisibility = () => {
+    button.hidden = window.scrollY < window.innerHeight * 0.65
+  }
+  window.addEventListener('scroll', updateVisibility, { passive: true })
+  window.addEventListener('resize', updateVisibility)
+  updateVisibility()
+
+  button.addEventListener('click', () => {
+    const heading = document.querySelector<HTMLElement>('main h1')
+    if (heading) {
+      heading.tabIndex = -1
+      heading.focus({ preventScroll: true })
+    }
+    const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches
+    window.scrollTo({ top: 0, behavior: reduceMotion ? 'instant' : 'smooth' })
+  })
+}
+
 void render()

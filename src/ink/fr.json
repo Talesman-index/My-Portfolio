@@ -142,7 +142,6 @@
   "Product design and web experiences": "Design produit et expériences web",
   "From idea to product": "De l’idée au produit",
   "I’m Sacca. I turn field research into prototypes, websites and tools that teams use every day.": "Je suis Sacca. Je transforme mes observations de terrain en prototypes, sites et outils utilisés au quotidien.",
-  "The approach": "La démarche",
   "I follow a task from the first question to the final click, testing the steps that cause hesitation.": "Je suis chaque tâche de la première question au dernier clic pour identifier les moments d’hésitation.",
   "Discovery": "Découverte",
   "I meet users and teams, observe the current process and decide which problems to tackle first.": "Je rencontre les équipes et les utilisateurs pour comprendre leurs pratiques et définir les priorités.",
@@ -262,8 +261,6 @@
   "Methodology": "Méthodologie",
   "METHODOLOGY": "MÉTHODOLOGIE",
   "Design Thinking in practice": "Le Design Thinking en pratique",
-  "I start by understanding how people work, then test ideas with them and refine the design based on what I learn.": "Je pars des usages réels, puis je teste mes idées avec les utilisateurs et j’affine le design à partir de leurs retours.",
-  "These five steps guide my work. What I learn in a test can send me back to rethink the problem or explore a new idea.": "Ces cinq étapes guident ma démarche. Un test peut m’amener à reformuler le problème ou à explorer une nouvelle piste.",
   "Applied expertise": "Expertises en pratique",
   "Empathize": "Comprendre les utilisateurs potentiels",
   "I observe how potential users work to understand what they need, where they run into difficulties and how they adapt.": "J’observe comment les utilisateurs potentiels travaillent pour comprendre leurs besoins, les difficultés qu’ils rencontrent et la façon dont ils s’y adaptent.",
@@ -274,5 +271,6 @@
   "Prototype": "Prototyper",
   "I build a clickable prototype of the key journey so users can try it before development starts.": "Je crée un prototype interactif du parcours principal pour que les utilisateurs puissent l’essayer avant le développement.",
   "Test": "Tester",
-  "I ask users to complete key tasks, watch where they hesitate and refine the prototype based on what I learn.": "Je propose des tâches concrètes aux utilisateurs, j’observe où ils hésitent et j’ajuste le prototype à partir de leurs retours."
+  "I ask users to complete key tasks, watch where they hesitate and refine the prototype based on what I learn.": "Je propose des tâches concrètes aux utilisateurs, j’observe où ils hésitent et j’ajuste le prototype à partir de leurs retours.",
+  "Design Thinking is a human-centered approach to problem-solving. In these five steps, I start with what people need, test ideas with them and use what I learn to refine a solution or rethink the problem.": "Le Design Thinking est une approche de résolution de problèmes centrée sur l’humain. En cinq étapes, je pars des besoins des utilisateurs, je teste mes idées et je m’appuie sur les résultats pour affiner la solution ou reformuler le problème."
 }
