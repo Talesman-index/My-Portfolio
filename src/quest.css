@@ -1334,3 +1334,8 @@ body .erga__faq-link .icon {
 .hub-page.ht-mob .ht-head .ht-word {
   font-size: 17vw;
 }
+
+.hero__lead strong {
+  color: #781f29;
+  font-weight: 700;
+}
