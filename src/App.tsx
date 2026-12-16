@@ -59,7 +59,7 @@ const LangSwitchControl = ({ lang, onToggle, isMobile }: { lang: 'en' | 'fr'; on
   </button>
 );
 
-const VALID_PROJECT_IDS: CaseStudyId[] = ['thobix', 'asset-iq', 'ehadj', 'beans', 'sagana', 'vortex', 'sport-advisor', 'truvox', 'tavares', 'strategy-arena', 'dolce-riviera'];
+const VALID_PROJECT_IDS: CaseStudyId[] = ['thobix', 'asset-iq', 'ehadj', 'beans', 'vortex', 'sport-advisor', 'truvox', 'tavares', 'strategy-arena', 'dolce-riviera'];
 
 function getViewFromHash(): 'home' | 'cv' | 'experiences' | 'services' | 'all-projects' | CaseStudyId {
   if (typeof window === 'undefined') return 'home';
@@ -89,7 +89,6 @@ const PROJECT_CONFIGS: Record<string, { title: string; color: string; categoryLa
   'tavares': { title: 'Tavares', color: '#F59E0B', categoryLabel: 'Cinematic Interactive Portfolio', year: '2025', externalLink: 'https://www.tavares.studio/' },
   'strategy-arena': { title: 'Strategy Arena', color: '#1E3A8A', categoryLabel: 'Strategic Consulting & Transformation', year: '2026', externalLink: 'https://www.talesman.space/#strategy-arena' },
   'dolce-riviera': { title: 'Dolce Riviera', color: '#C5A059', categoryLabel: 'Luxury Hospitality UI/UX Interface', year: '2025', externalLink: 'https://www.talesman.space/#dolce-riviera' },
-  'sagana': { title: 'Sagana', color: '#7C3AED', categoryLabel: 'Modular Design Systems', year: '2025', externalLink: 'https://www.sagana-agency.com/' },
   'the-refuge': { title: 'The Refuge', color: '#0D3479', categoryLabel: 'Humanitarian Impact Portal', year: '2025', externalLink: 'https://your-refuge.vercel.app/' },
   'vortex': { title: 'Vortex Gallery', color: '#EAB308', categoryLabel: 'Immersive Web3 Exhibition', year: '2024', externalLink: 'https://www.behance.net/gallery/218017715/Mobile-App-to-buy-fuel' },
   'sport-advisor': { title: 'Sport Advisor', color: '#000000', categoryLabel: 'Mobile App & Athletic Engine', year: '2024', externalLink: 'https://www.behance.net/gallery/232665713/Sport-Advisor-IA-dAnalyse-Sportive' }
@@ -621,7 +620,6 @@ const AllProjectsView = ({
     { id: 'tavares', title: 'Tavares & Visuals', category: 'web', tag: 'Creative Art Direction', date: 'NOV 2025', img: '/imgs/tavares.png', color: '#F59E0B', desc: lang === 'fr' ? 'Direction artistique web d\'exception, vitrines cinématographiques et e-commerce.' : 'Curated collection of cinematic showcase sites, editorial e-commerce & galleries.', deliverables: ['Showreel Player', 'Black Theme', 'Micro-animations'] },
     { id: 'truvox', title: 'Truvox Studio', category: 'web', tag: 'Web Design & Studio', date: 'OCT 2025', img: '/imgs/truvox_cover.png', color: '#10B981', desc: lang === 'fr' ? 'Expériences numériques d\'exception, stratégie de marque & développement.' : 'High-end studio brand experience, web design & development.', deliverables: ['Brand Strategy', 'Quote Tunnel', 'Performance Web'] },
     { id: 'sport-advisor', title: 'Sport Advisor', category: 'mobile', tag: 'AI & Data Visualization', date: 'SEP 2025', img: '/imgs/advisor.webp', color: '#00FA9A', desc: lang === 'fr' ? 'Plateforme d\'analyse et de pronostics sportifs basés sur l\'intelligence artificielle.' : 'AI-driven sports analysis & data visualization platform.', deliverables: ['AI Prediction Engine', 'Odds Comparer', 'Confidence Gauges'] },
-    { id: 'sagana', title: 'Sagana Agency', category: 'web', tag: 'Web Art Direction', date: 'AUG 2025', img: '/imgs/sagana.png', color: '#F59E0B', desc: lang === 'fr' ? 'Site vitrine d\'excellence pour agence de conseil stratégique haut de gamme.' : 'High-end showcase site for elite advisory agency.', deliverables: ['Editorial Layout', 'High-end Branding', 'Micro-interactions'] },
     { id: 'dolce-riviera', title: 'Dolce Riviera', category: 'web', tag: 'Luxury Hospitality UI/UX Interface', date: 'JUL 2025', img: '/imgs/dolce_cover.png', color: '#C5A059', desc: lang === 'fr' ? 'Interface UI/UX d\'exception & landing page pour un hôtel de luxe sur la Riviera.' : 'Luxury hospitality UI/UX interface concept & booking funnel.', deliverables: ['UI/UX Design System', 'Booking Funnel UI', 'Fluid Luxury Typography'] }
   ];
 
@@ -1079,7 +1077,6 @@ const AllProjectsModal = ({
     { id: 'tavares', title: 'Tavares & Visuals', tag: 'Creative Art Direction', date: 'NOV 2025', img: '/imgs/tavares.png', color: '#F59E0B', desc: lang === 'fr' ? 'Direction artistique web, vitrines cinématographiques & e-commerce.' : 'Cinematic showcase sites, editorial e-commerce & galleries.' },
     { id: 'truvox', title: 'Truvox Studio', tag: 'Web Design & Studio', date: 'OCT 2025', img: '/imgs/truvox_cover.png', color: '#10B981', desc: lang === 'fr' ? 'Expériences numériques d\'exception & identité digitale de studio.' : 'High-end studio brand experience & digital showcase.' },
     { id: 'sport-advisor', title: 'Sport Advisor', tag: 'AI & Data Visualization', date: 'SEP 2025', img: '/imgs/advisor.webp', color: '#00FA9A', desc: lang === 'fr' ? 'Plateforme d\'analyse et de pronostics sportifs basés sur l\'IA.' : 'AI-driven sports analysis & data visualization platform.' },
-    { id: 'sagana', title: 'Sagana', tag: 'Web Art Direction', date: 'AUG 2025', img: '/imgs/sagana.png', color: '#F59E0B', desc: lang === 'fr' ? 'Vitrine d\'excellence pour agence de conseil haut de gamme.' : 'High-end showcase site for elite advisory agency.' },
     { id: 'dolce-riviera', title: 'Dolce Riviera', tag: 'Luxury Hospitality UI/UX Interface', date: 'JUL 2025', img: '/imgs/dolce_cover.png', color: '#C5A059', desc: lang === 'fr' ? 'Interface UI/UX d\'exception pour l\'hôtellerie de luxe sur la Riviera.' : 'Luxury hospitality UI/UX interface concept for Riviera resort.' }
   ];
 
@@ -1241,7 +1238,7 @@ export default function App() {
       description = lang === 'fr' ? "Expertises : Conception de SaaS B2B, Design Systems multi-produits, Vibe Coding & Direction Artistique." : "Capabilities: B2B SaaS design, multi-brand design systems, Vibe Coding, and web art direction.";
     } else if (currentView === 'all-projects') {
       title = lang === 'fr' ? "Archive Complète des Projets & Case Studies · Sacca Dafia" : "Complete Projects Archive & Case Studies · Sacca Dafia";
-      description = lang === 'fr' ? "Archives des études de cas de Sacca Dafia : Asset IQ, eHadj, Beans, Thobix Eclou, Tavares, Dolce Riviera, Sagana." : "Case studies archive of Sacca Dafia: Asset IQ, eHadj, Beans, Thobix Eclou, Tavares, Dolce Riviera, Sagana.";
+      description = lang === 'fr' ? "Archives des études de cas de Sacca Dafia : Asset IQ, eHadj, Beans, Thobix Eclou, Tavares, Dolce Riviera." : "Case studies archive of Sacca Dafia: Asset IQ, eHadj, Beans, Thobix Eclou, Tavares, Dolce Riviera.";
     } else if (VALID_PROJECT_IDS.includes(currentView as CaseStudyId)) {
       const study = caseStudiesData[lang]?.[currentView as CaseStudyId];
       if (study) {

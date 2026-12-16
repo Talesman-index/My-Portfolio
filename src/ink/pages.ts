@@ -14,7 +14,6 @@ const ids: CaseStudyId[] = [
   'asset-iq',
   'ehadj',
   'beans',
-  'sagana',
   'vortex',
   'sport-advisor',
   'truvox',
@@ -27,7 +26,6 @@ const categories = [
   'tech',
   'tech',
   'shop',
-  'food',
   'health',
   'health',
   'food',
@@ -35,14 +33,14 @@ const categories = [
   'tech',
   'stay',
 ]
-const years = [2026, 2026, 2026, 2025, 2025, 2024, 2024, 2025, 2025, 2026, 2025]
+const years = [2026, 2026, 2026, 2025, 2024, 2024, 2025, 2025, 2026, 2025]
 const disciplines = [
   {
     slug: 'product-design',
     name: 'Product design',
     art: 'compass',
     place: 'stick',
-    examples: [1, 2, 3, 5],
+    examples: [1, 2, 3, 4],
     lead: 'I map how people work and design the steps that take them from a question to a decision.',
     focus: 'Workflows that fit the job',
     example:
@@ -58,7 +56,7 @@ const disciplines = [
     name: 'UI/UX design',
     art: 'quill',
     place: 'brush',
-    examples: [2, 6, 5, 3],
+    examples: [2, 5, 4, 3],
     lead: 'I turn interviews, sketches and usability tests into interfaces for the web and mobile.',
     focus: 'A clear next step',
     example:
@@ -74,7 +72,7 @@ const disciplines = [
     name: 'Web design',
     art: 'scroll',
     place: 'paper',
-    examples: [0, 8, 10, 7],
+    examples: [0, 7, 9, 6],
     lead: 'I design responsive websites for creative studios, independent artists and businesses.',
     focus: 'Let the work set the pace',
     example:
@@ -90,7 +88,7 @@ const disciplines = [
     name: 'Design systems',
     art: 'shield',
     place: 'stone',
-    examples: [4, 1, 3, 9],
+    examples: [1, 2, 3, 8],
     lead: 'I build reusable components and document their behavior so teams can ship consistent interfaces.',
     focus: 'One vocabulary for the team',
     example:
@@ -139,7 +137,6 @@ const projectIllustrations: Record<CaseStudyId, string> = {
   'asset-iq': '/quest/asset-surveyor.webp',
   ehadj: '/quest/pilgrim-itinerary.webp',
   beans: '/quest/guild-ledger.webp',
-  sagana: '/quest/stage-lantern.webp',
   vortex: '/quest/research-spyglass.webp',
   'sport-advisor': '/quest/compass.webp',
   truvox: '/quest/sealed-letter.webp',
@@ -149,7 +146,6 @@ const projectIllustrations: Record<CaseStudyId, string> = {
 }
 const websiteIds = new Set<CaseStudyId>([
   'thobix',
-  'sagana',
   'truvox',
   'tavares',
   'strategy-arena',

@@ -26,7 +26,7 @@ export interface CaseStudyData {
   ctaLabel?: string;
 }
 
-export type CaseStudyId = 'thobix' | 'asset-iq' | 'ehadj' | 'beans' | 'sagana' | 'vortex' | 'sport-advisor' | 'truvox' | 'tavares' | 'strategy-arena' | 'dolce-riviera';
+export type CaseStudyId = 'thobix' | 'asset-iq' | 'ehadj' | 'beans' | 'vortex' | 'sport-advisor' | 'truvox' | 'tavares' | 'strategy-arena' | 'dolce-riviera';
 
 export const caseStudiesData: Record<'en' | 'fr', Record<CaseStudyId, CaseStudyData>> = {
   fr: {
@@ -108,47 +108,6 @@ export const caseStudiesData: Record<'en' | 'fr', Record<CaseStudyId, CaseStudyD
       insight: "L’intégrité de la donnée n’est pas une option, c’est le moteur du système. L'onboarding basé sur le NPI a été la clé de voûte de la réussite.",
       conclusion: "eHadj a transformé une logistique complexe en un processus industriel fiable, sécurisant le voyage sacré de milliers de Béninois.",
       externalLink: "https://ehadj.aglo.bj/"
-    },
-    'sagana': {
-      title: "Sagana",
-      subtitle: "Identité et performance web pour une agence digitale premium",
-      label: "Creative Direction & Web Development",
-      color: "#DFFF00",
-      bgImage: "/imgs/sagana.png",
-      context: "Sagana est une agence digitale premium qui avait besoin d'un site web à la hauteur de son positionnement haut de gamme. Le site existant manquait de fluidité, d'impact visuel et de conversion.",
-      contextTitle: "Le positionnement d'une marque haut de gamme.",
-      challenge: "Créer une expérience de marque immersive avec des animations sophistiquées sans sacrifier les performances de chargement et le référencement naturel (SEO).",
-      challengeTitle: "Allier esthétique premium et performance pure.",
-      challengeImg: "/imgs/sagana.png",
-      decisions: [
-        {
-          title: "Micro-animations fluides",
-          desc: "Intégration d'animations interactives sur les survols de cartes et les transitions de pages.",
-          why: "Renforce le sentiment de qualité premium et de maîtrise technique."
-        },
-        {
-          title: "Dark Mode par défaut",
-          desc: "Palette sombre accentuée par des touches néon pour un style moderne et technologique.",
-          why: "Donne une impression de modernité immédiate et réduit la fatigue oculaire."
-        }
-      ],
-      solution: "Une architecture basée sur React et Framer Motion, optimisant chaque transition. Le site utilise des techniques de chargement progressif pour offrir une fluidité absolue.",
-      solutionTitle: "Optimisation de bout en bout et Framer Motion.",
-      dashboardImg: "/imgs/SAGANA-—-Agence-Digitale-Premium-04-26-2026_10_55_AM.png",
-      features: [
-        { title: "Animations 60fps", desc: "Transitions fluides basées sur Framer Motion et CSS transitions." },
-        { title: "Performance brute", desc: "Score Lighthouse supérieur à 95 grâce à l'optimisation des images et du code." },
-        { title: "SEO Structuré", desc: "Balisage sémantique rigoureux pour maximiser la visibilité organique." },
-        { title: "Responsive Adaptatif", desc: "Mise en page fluide adaptée à tous les types d'écrans." }
-      ],
-      insight: "La performance est un élément de design. Un site esthétique mais lent perd ses visiteurs avant même qu'ils ne voient les visuels.",
-      impact: [
-        "Augmentation de 40% du temps passé sur le site",
-        "Hausse de 25% des demandes de contact qualifiées",
-        "Une image de marque renforcée et alignée avec le positionnement premium"
-      ],
-      conclusion: "Sagana dispose désormais d'un site vitrine d'excellence qui fait écho à la qualité de ses services et attire des clients haut de gamme.",
-      externalLink: "https://www.sagana-agency.com/"
     },
     'vortex': {
       title: "Vortex",
@@ -564,47 +523,6 @@ export const caseStudiesData: Record<'en' | 'fr', Record<CaseStudyId, CaseStudyD
       insight: "Data integrity is not an option; it is the core engine of the system. The NPI-based onboarding was the key to this success.",
       conclusion: "eHadj transformed a complex logistics operation into a reliable industrial process, securing the sacred journey of thousands of Beninese pilgrims.",
       externalLink: "https://ehadj.aglo.bj/"
-    },
-    'sagana': {
-      title: "Sagana",
-      subtitle: "Identity and web performance for a premium digital agency",
-      label: "Creative Direction & Web Development",
-      color: "#DFFF00",
-      bgImage: "/imgs/sagana.png",
-      context: "Sagana is a premium digital agency that required a website reflecting its high-end positioning. The previous site lacked smooth animations, visual impact, and conversion power.",
-      contextTitle: "Brand positioning for premium agencies.",
-      challenge: "Create an immersive brand experience with sophisticated animations without sacrificing loading speeds and search engine optimization (SEO).",
-      challengeTitle: "Blending premium aesthetics with pure performance.",
-      challengeImg: "/imgs/sagana.png",
-      decisions: [
-        {
-          title: "Fluid Micro-Animations",
-          desc: "Integrating interactive hover states on cards and smooth page transitions.",
-          why: "Reinforces the feeling of premium quality and technical expertise."
-        },
-        {
-          title: "Dark Mode Default",
-          desc: "Dark color scheme accented by neon touches for a modern, tech-focused style.",
-          why: "Creates immediate visual impact and reduces eye strain."
-        }
-      ],
-      solution: "An architecture based on React and Framer Motion, optimizing every transition. The site uses progressive loading techniques to achieve absolute smoothness.",
-      solutionTitle: "End-to-end asset optimization and Framer Motion.",
-      dashboardImg: "/imgs/SAGANA-—-Agence-Digitale-Premium-04-26-2026_10_55_AM.png",
-      features: [
-        { title: "60fps Animations", desc: "Fluid transitions based on Framer Motion and CSS transitions." },
-        { title: "Raw Performance", desc: "Lighthouse score of 95+ achieved through image and code optimization." },
-        { title: "SEO Structuré", desc: "Rigorous semantic markup to maximize organic search visibility." },
-        { title: "Responsive Design", desc: "Fluid layouts adapted to all screen resolutions." }
-      ],
-      insight: "Performance is a design element. A beautiful but slow site loses its visitors before they can even appreciate the visuals.",
-      impact: [
-        "40% increase in average session duration",
-        "25% rise in qualified contact inquiries",
-        "A strengthened brand identity aligned with high-end market positioning"
-      ],
-      conclusion: "Sagana now boasts a state-of-the-art showcase website that matches the premium quality of its services and attracts high-end clients.",
-      externalLink: "https://www.sagana-agency.com/"
     },
     'vortex': {
       title: "Vortex",
