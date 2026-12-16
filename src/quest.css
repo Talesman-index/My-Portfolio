@@ -607,7 +607,7 @@ html.intro-on .quest-map {
   pointer-events: none;
 }
 .quest-sheet {
-  width: min(92vw, 111svh, 66rem);
+  width: min(92vw, 108svh, 64rem);
   position: relative;
   text-align: center;
   color: var(--wine);
@@ -615,17 +615,18 @@ html.intro-on .quest-map {
 .quest-sheet svg {
   width: 100%;
   display: block;
+  overflow: visible;
 }
 .quest-sheet p {
   font:
-    600 clamp(2rem, min(7vw, 7svh), 4.5rem)/1 Chronicle,
+    600 clamp(2rem, min(6.6vw, 6.6svh), 4.2rem)/1 Chronicle,
     serif;
   letter-spacing: -0.04em;
   margin: 0;
 }
 .quest-sheet span {
   display: block;
-  margin-top: 1rem;
+  margin-top: 0.9rem;
   font:
     600 clamp(0.66rem, 1.45svh, 0.9rem)/1.35 Inscription,
     serif;
@@ -637,23 +638,43 @@ html.intro-on .quest-map {
   stroke-dashoffset: 1;
 }
 .quest-rim {
-  animation: ink-trail 1.65s 0.15s cubic-bezier(0.45, 0, 0.2, 1) both;
+  animation: ink-trail 1.4s 0.15s cubic-bezier(0.45, 0, 0.2, 1) both;
+}
+.quest-route {
+  animation: ink-trail 2.25s 0.35s cubic-bezier(0.4, 0, 0.2, 1) both;
 }
 .quest-crest,
-.quest-star {
+.quest-star,
+.quest-stop,
+.quest-destination {
   transform-box: fill-box;
   transform-origin: center;
-  animation: seal-in 1.15s 0.32s both;
+}
+.quest-crest {
+  animation: seal-in 0.95s 0.25s both;
+}
+.quest-stop {
+  filter: drop-shadow(0 4px 8px #3a200926);
+  animation: seal-in 0.65s both;
+}
+.quest-stop--1 { animation-delay: 0.35s; }
+.quest-stop--2 { animation-delay: 0.75s; }
+.quest-stop--3 { animation-delay: 1.15s; }
+.quest-stop--4 { animation-delay: 1.55s; }
+.quest-stop--5 { animation-delay: 1.9s; }
+.quest-destination {
+  filter: drop-shadow(0 6px 12px #3a20092e);
+  animation: seal-in 0.8s 2.1s both;
 }
 .quest-star {
-  animation: seal-in 0.65s 3.58s both;
+  animation: seal-in 0.55s 2.4s both;
 }
 .quest-sheet p,
 .quest-sheet span {
-  animation: inscribe 1s 0.48s both;
+  animation: inscribe 0.85s 0.35s both;
 }
 .quest-sheet span {
-  animation-delay: 0.84s;
+  animation-delay: 0.65s;
 }
 @keyframes ink-trail {
   from {
@@ -666,7 +687,7 @@ html.intro-on .quest-map {
 @keyframes seal-in {
   from {
     opacity: 0;
-    transform: scale(0.75);
+    transform: scale(0.82);
   }
   to {
     opacity: 1;
@@ -676,7 +697,7 @@ html.intro-on .quest-map {
 @keyframes inscribe {
   from {
     opacity: 0;
-    transform: translateY(9px);
+    transform: translateY(8px);
   }
   to {
     opacity: 1;
@@ -685,7 +706,8 @@ html.intro-on .quest-map {
 }
 html.intro-on .intro__skip {
   position: fixed;
-  bottom: 1.5rem;
+  bottom: clamp(2rem, 6svh, 4.5rem);
+  right: clamp(2rem, 5vw, 6rem);
 }
 @media (prefers-reduced-motion: reduce) {
   .quest-map {
@@ -728,14 +750,9 @@ html.intro-on .intro__skip {
   mix-blend-mode: multiply;
   opacity: 0.15;
 }
-.quest-sheet svg {
-  overflow: visible;
-  transform-origin: center;
-  will-change: transform;
-}
 .quest-caption {
   position: relative;
-  margin-top: clamp(2.5rem, 8svh, 6rem);
+  margin-top: clamp(1.75rem, 5svh, 3.75rem);
 }
 .quest-caption span::before,
 .quest-caption span::after {
@@ -748,25 +765,7 @@ html.intro-on .intro__skip {
   margin: 0 0.8em;
 }
 .quest-land {
-  animation: chart-land 1.35s ease-out both;
-}
-.quest-destination {
-  animation: inscribe 1.1s 1.92s both;
-}
-.quest-arrived .quest-sheet {
-  animation: approach 1.27s cubic-bezier(0.42, 0, 0.55, 1) both;
-}
-.quest-arrived .quest-caption {
-  transition: opacity 0.48s;
-  opacity: 0;
-}
-.quest-sheet {
-  transform-origin: 71% 19%;
-}
-@keyframes approach {
-  to {
-    transform: scale(2.1);
-  }
+  animation: chart-land 1.1s ease-out both;
 }
 @keyframes chart-land {
   from {
@@ -775,116 +774,22 @@ html.intro-on .intro__skip {
 }
 @media (max-width: 650px) {
   .quest-sheet {
-    width: 96vw;
+    width: 95vw;
   }
   .quest-sheet p {
-    font-size: 9.5vw;
+    font-size: 8.8vw;
   }
   .quest-map::before {
     background-size: auto 26svh;
   }
 }
-html.intro-on .intro__skip {
-  bottom: clamp(2rem, 6svh, 4.5rem);
-  right: clamp(2rem, 5vw, 6rem);
-}
 .quest-dial {
   transform-origin: 0 0;
-  animation: dial-turn 12s linear infinite;
+  animation: dial-turn 16s linear infinite;
 }
 @keyframes dial-turn {
   to {
     transform: rotate(90deg);
-  }
-}
-.quest-rider {
-  animation: canter 0.36s ease-in-out infinite alternate;
-}
-.stride {
-  transform-box: fill-box;
-  transform-origin: top center;
-  animation: stride 0.38s ease-in-out infinite alternate;
-}
-.stride:nth-child(2) {
-  animation-direction: alternate-reverse;
-}
-@keyframes stride {
-  from {
-    transform: scaleX(0.65);
-  }
-  to {
-    transform: scaleX(1.12);
-  }
-}
-@keyframes canter {
-  from {
-    transform: translateY(-2px) rotate(-3deg);
-  }
-  to {
-    transform: translateY(0) rotate(2deg);
-  }
-}
-.rider-trail circle {
-  animation: road-dust 0.69s ease-out infinite;
-}
-.rider-trail circle:nth-child(2) {
-  animation-delay: -0.23s;
-}
-.rider-trail circle:nth-child(3) {
-  animation-delay: -0.46s;
-}
-@keyframes road-dust {
-  from {
-    opacity: 0.85;
-  }
-  to {
-    transform: translate(-25px, -8px);
-    opacity: 0;
-  }
-}
-.quest-marker {
-  animation:
-    ride-in 0.4s 0.55s both,
-    ride-out 0.42s 3.58s forwards;
-}
-@keyframes ride-in {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
-}
-@keyframes ride-out {
-  to {
-    opacity: 0;
-  }
-}
-.arrival-ring {
-  animation: arrival-ring 1.2s 3.55s both;
-}
-.arrival-ring + circle {
-  animation-delay: 3.72s;
-}
-@keyframes arrival-ring {
-  from {
-    opacity: 0;
-    transform: scale(0.3);
-  }
-  25% {
-    opacity: 1;
-  }
-  to {
-    opacity: 0;
-    transform: scale(2);
-  }
-}
-@media (max-width: 650px) {
-  .quest-caption {
-    margin-top: 14svh;
-  }
-  .quest-sheet {
-    transform-origin: 60% 20%;
   }
 }
 
