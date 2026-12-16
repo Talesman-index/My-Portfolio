@@ -977,6 +977,63 @@ body .cv-method {
   }
 }
 
+/* Career timeline illustrations: keep each row balanced with no overlap */
+body .cv-row {
+  align-items: center;
+}
+body .cv-row__year {
+  grid-column: 1 / 5;
+}
+body .cv-row__art {
+  grid-column: 5 / 8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+}
+body .cv-row__art .cv-card {
+  position: static;
+  left: auto;
+  top: auto;
+  rotate: none;
+  width: auto;
+  height: clamp(6.5rem, 9.5vw, 9.5rem);
+  max-width: 100%;
+  object-fit: contain;
+  background: none;
+}
+body .cv-row__art--pair .cv-card {
+  max-width: 48%;
+  height: clamp(5.5rem, 8.2vw, 8.2rem);
+}
+body .cv-row__art--pair .cv-card--a {
+  rotate: -3deg;
+}
+body .cv-row__art--pair .cv-card--b {
+  rotate: 3deg;
+}
+body.cv-tab .cv-row__year {
+  grid-column: 1 / -1;
+}
+body.cv-tab .cv-row__art {
+  grid-column: 1 / 5;
+}
+body.cv-tab .cv-row__entry {
+  grid-column: 5 / 13;
+}
+body.cv-mob .cv-row__year,
+body.cv-mob .cv-row__art,
+body.cv-mob .cv-row__entry {
+  grid-column: 1 / -1;
+}
+body.cv-mob .cv-row__art {
+  justify-content: flex-start;
+}
+body.cv-mob .cv-row__art .cv-card {
+  height: clamp(5.5rem, 24vw, 7.5rem);
+  margin-top: 0;
+}
+
 /* Suspended folios. The scene places the end of the cord at 44.4 units. */
 body .erga-scene__link {
   --gilt: #b38a48;
@@ -1055,6 +1112,115 @@ body .erga-card__kind {
   body .erga-scene__link:is(:hover,:focus-visible) {
     translate: 0 -4px;
     box-shadow: inset 0 0 0 5px #fcf2da, inset 0 0 0 6px #b38a48, 0 15px 24px #43260d38;
+  }
+}
+
+/* Editorial colophon FAQ at the bottom of the portfolio scene */
+body .erga-scene {
+  --end-y: 3140;
+}
+body .erga-scene__note {
+  z-index: 4;
+  top: calc((var(--note-y) + var(--lift) + 60) * var(--u));
+  width: min(46rem, 100% - 2 * var(--gutter));
+}
+body .erga__about {
+  margin-top: 1.25rem;
+  padding: clamp(1.5rem, 3vw, 2.25rem) clamp(1.25rem, 3.5vw, 2.75rem);
+  background: linear-gradient(110deg, #f7e8c9eb, #fff9edf5 48%, #f4e3c2eb);
+  border: 1px solid #99703999;
+  border-radius: 2px;
+  box-shadow: inset 0 0 0 5px #fcf2da, inset 0 0 0 6px #b38a4855, 0 10px 24px #43260d1a;
+  color: #4f3a29;
+  font-size: clamp(0.92rem, 1.02vw, 1rem);
+  line-height: 1.6;
+  text-align: left;
+}
+body .erga__about-lead {
+  margin: 0 0 1.25rem;
+  text-align: center;
+  color: #59422e;
+  text-wrap: balance;
+}
+body .erga__faq {
+  display: grid;
+  gap: 0.25rem;
+}
+body .erga__faq-item {
+  border-top: 1px solid #b38a4855;
+}
+body .erga__faq-item:last-child {
+  border-bottom: 1px solid #b38a4855;
+}
+body .erga__faq-item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.95rem 0.25rem;
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 1.25vw, 1.16rem);
+  line-height: 1.35;
+  color: #6b1d26;
+  transition: color .2s ease;
+}
+body .erga__faq-item summary::-webkit-details-marker {
+  display: none;
+}
+body .erga__faq-item summary::after {
+  content: "+";
+  flex: none;
+  font-family: var(--font);
+  font-size: 1.2rem;
+  font-weight: 400;
+  color: #997039;
+  transition: transform .2s ease;
+}
+body .erga__faq-item[open] summary::after {
+  content: "−";
+}
+body .erga__faq-item summary:hover {
+  color: #321c19;
+}
+body .erga__faq-body {
+  padding: 0 0.25rem 1.05rem;
+}
+body .erga__faq-body p {
+  margin: 0 0 0.75rem;
+  color: #4f3a29;
+  line-height: 1.6;
+}
+body .erga__faq-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-family: var(--font-label);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #7b2028;
+  text-decoration: none;
+  border-bottom: 1px solid #b38a4888;
+  padding-bottom: 2px;
+}
+body .erga__faq-link:hover {
+  color: #321c19;
+  border-bottom-color: #321c19;
+}
+body .erga__faq-link .icon {
+  width: 0.95em;
+  height: 0.95em;
+}
+@media (max-width: 760px) {
+  body .erga-scene__note {
+    position: relative;
+    top: auto;
+    left: auto;
+    transform: none;
+    margin: 2rem auto 3rem;
   }
 }
 

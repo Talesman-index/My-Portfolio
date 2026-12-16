@@ -134,10 +134,33 @@ function gallery(main: HTMLElement) {
   })
   sample.remove()
 }
+const projectIllustrations: Record<CaseStudyId, string> = {
+  thobix: '/quest/camera-obscura.webp',
+  'asset-iq': '/quest/asset-surveyor.webp',
+  ehadj: '/quest/pilgrim-itinerary.webp',
+  beans: '/quest/guild-ledger.webp',
+  sagana: '/quest/stage-lantern.webp',
+  vortex: '/quest/research-spyglass.webp',
+  'sport-advisor': '/quest/compass.webp',
+  truvox: '/quest/sealed-letter.webp',
+  tavares: '/quest/quill.webp',
+  'strategy-arena': '/quest/shield.webp',
+  'dolce-riviera': '/quest/open-gate.webp',
+}
+const websiteIds = new Set<CaseStudyId>([
+  'thobix',
+  'sagana',
+  'truvox',
+  'tavares',
+  'strategy-arena',
+  'dolce-riviera',
+])
 function project(main: HTMLElement, id: CaseStudyId) {
   const index = ids.indexOf(id),
     next = ids[(index + 1) % ids.length]
   const data = projects[id]
+  const heroArt = main.querySelector<HTMLImageElement>('.case-hero__art')
+  if (heroArt) heroArt.src = projectIllustrations[id]
   put(main, '.study-jump', fr ? 'Découvrir le projet' : 'Explore the project')
   put(
     main,
@@ -152,7 +175,7 @@ function project(main: HTMLElement, id: CaseStudyId) {
   put(main, '.case-hero__lede', data.subtitle)
   const facts = main.querySelectorAll('dd')
   facts[0].textContent = data.label
-  facts[1].textContent = 'Figma'
+  facts[1].textContent = websiteIds.has(id) ? 'Antigravity, Figma, Framer' : 'Figma'
   facts[2].textContent = String(years[index])
   const site = main.querySelector<HTMLAnchorElement>('.case-facts__site')!
   if (data.externalLink) {
@@ -160,7 +183,7 @@ function project(main: HTMLElement, id: CaseStudyId) {
     site.firstChild!.textContent =
       data.ctaLabel || (site.href.includes('behance') ? 'Behance' : 'Live site')
   } else site.remove()
-  const mainImage = main.querySelector('img')!
+  const mainImage = main.querySelector<HTMLImageElement>('.case-shot--wide img')!
   mainImage.src = data.bgImage
   mainImage.alt = data.title
   const parts = main.querySelectorAll('.case-part')
