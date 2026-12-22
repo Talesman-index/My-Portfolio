@@ -605,7 +605,7 @@ html.intro-on .quest-map {
   pointer-events: none;
 }
 .quest-sheet {
-  width: min(92vw, 108svh, 64rem);
+  width: min(88vw, 100svh, 54rem);
   position: relative;
   text-align: center;
   color: var(--wine);
@@ -617,62 +617,48 @@ html.intro-on .quest-map {
 }
 .quest-sheet p {
   font:
-    600 clamp(2rem, min(6.6vw, 6.6svh), 4.2rem)/1 Chronicle,
+    600 clamp(1.9rem, min(6vw, 6svh), 3.6rem)/1 Chronicle,
     serif;
-  letter-spacing: -0.04em;
+  letter-spacing: -0.035em;
   margin: 0;
 }
 .quest-sheet span {
   display: block;
-  margin-top: 0.9rem;
+  margin-top: 0.85rem;
   font:
-    600 clamp(0.66rem, 1.45svh, 0.9rem)/1.35 Inscription,
+    600 clamp(0.66rem, 1.4svh, 0.86rem)/1.35 Inscription,
     serif;
-  letter-spacing: 0.27em;
-}
-.quest-route,
-.quest-rim {
-  stroke-dasharray: 1;
-  stroke-dashoffset: 1;
-}
-.quest-rim {
-  animation: ink-trail 1.4s 0.15s cubic-bezier(0.45, 0, 0.2, 1) both;
+  letter-spacing: 0.26em;
 }
 .quest-route {
-  animation: ink-trail 2.25s 0.35s cubic-bezier(0.4, 0, 0.2, 1) both;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: ink-trail 1.95s 0.25s cubic-bezier(0.4, 0, 0.2, 1) both;
 }
 .quest-crest,
-.quest-star,
 .quest-stop,
 .quest-destination {
   transform-box: fill-box;
   transform-origin: center;
+  filter: sepia(0.16) saturate(0.82) drop-shadow(0 4px 10px #3a200914);
 }
 .quest-crest {
-  animation: seal-in 0.95s 0.25s both;
+  animation: seal-soft 0.9s 0.12s ease-out both;
 }
 .quest-stop {
-  filter: drop-shadow(0 4px 8px #3a200926);
-  animation: seal-in 0.65s both;
+  animation: seal-soft 0.75s ease-out both;
 }
-.quest-stop--1 { animation-delay: 0.35s; }
-.quest-stop--2 { animation-delay: 0.75s; }
-.quest-stop--3 { animation-delay: 1.15s; }
-.quest-stop--4 { animation-delay: 1.55s; }
-.quest-stop--5 { animation-delay: 1.9s; }
+.quest-stop--1 { animation-delay: 0.75s; }
+.quest-stop--2 { animation-delay: 1.3s; }
 .quest-destination {
-  filter: drop-shadow(0 6px 12px #3a20092e);
-  animation: seal-in 0.8s 2.1s both;
-}
-.quest-star {
-  animation: seal-in 0.55s 2.4s both;
+  animation: seal-soft 0.9s 1.75s ease-out both;
 }
 .quest-sheet p,
 .quest-sheet span {
-  animation: inscribe 0.85s 0.35s both;
+  animation: inscribe 0.9s 0.25s ease-out both;
 }
 .quest-sheet span {
-  animation-delay: 0.65s;
+  animation-delay: 0.5s;
 }
 @keyframes ink-trail {
   from {
@@ -682,14 +668,14 @@ html.intro-on .quest-map {
     stroke-dashoffset: 0;
   }
 }
-@keyframes seal-in {
+@keyframes seal-soft {
   from {
     opacity: 0;
-    transform: scale(0.82);
+    transform: scale(0.95) translateY(3px);
   }
   to {
-    opacity: 1;
-    transform: scale(1);
+    opacity: 0.86;
+    transform: scale(1) translateY(0);
   }
 }
 @keyframes inscribe {
@@ -715,25 +701,9 @@ html.intro-on .intro__skip {
 
 .quest-border {
   position: absolute;
-  inset: clamp(12px, 2.6vw, 38px);
-  border: 1px solid #a77c3d85;
-  outline: 3px double #99652e80;
-  outline-offset: 5px;
+  inset: clamp(14px, 2.5vw, 34px);
+  border: 1px solid #a77c3d55;
   pointer-events: none;
-}
-.quest-border::before,
-.quest-border::after {
-  content: '✦';
-  position: absolute;
-  left: 50%;
-  transform: translate(-50%, -50%);
-  color: #935824;
-  background: #efe1c4;
-  padding: 0 0.8rem;
-  font-size: 1.3rem;
-}
-.quest-border::after {
-  top: 100%;
 }
 .quest-map {
   overflow: hidden;
@@ -746,7 +716,7 @@ html.intro-on .intro__skip {
   z-index: -1;
   background: url('/quest/realm.webp') center bottom/100% auto no-repeat;
   mix-blend-mode: multiply;
-  opacity: 0.15;
+  opacity: 0.08;
 }
 .quest-caption {
   position: relative;

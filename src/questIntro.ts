@@ -33,7 +33,7 @@ export function prepareQuest(map: HTMLElement) {
   window.setTimeout(() => {
     elapsed = true
     if (ready) begin()
-  }, 3150)
+  }, 2650)
   document.addEventListener(
     'quest:ready',
     () => {
