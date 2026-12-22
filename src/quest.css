@@ -972,6 +972,102 @@ body.cv-mob .cv-row__art .cv-card {
   margin-top: 0;
 }
 
+/* Profile tools & background lists: structured ink-notebook rows */
+body .cv-v {
+  border-top-color: #9c723855;
+}
+body .cv-v__list {
+  gap: 0;
+}
+body .cv-v__list > li:not(:last-child) {
+  position: relative;
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr);
+  column-gap: clamp(1rem, 2.2vw, 2rem);
+  row-gap: 0.35rem;
+  align-items: baseline;
+  padding: 1.35rem 0;
+}
+body .cv-v__list > li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 1px;
+  background: linear-gradient(90deg, #2b1d1766, #9c723844 70%, transparent);
+}
+body .cv-v__list > li:first-child {
+  padding-top: 0.25rem;
+}
+body .cv-v__list > li > .cv-label {
+  grid-column: 1;
+  grid-row: 1 / 3;
+  margin: 0;
+  color: #7b2028;
+  font-weight: 600;
+}
+body .cv-v__list > li > .cv-p,
+body .cv-v__list > li > .cv-v__t,
+body .cv-v__list > li > .cv-v__sm {
+  grid-column: 2;
+  margin: 0;
+}
+body .cv-v__list .cv-v__t {
+  font-family: Chronicle, serif;
+  font-size: clamp(1.2rem, 1.55vw, 1.42rem);
+  font-weight: 600;
+  line-height: 1.2;
+  color: #261812;
+}
+body .cv-v__list .cv-p,
+body .cv-v__list .cv-v__sm {
+  color: #4a392c;
+  line-height: 1.6;
+}
+body .cv-v__list > li:last-child {
+  padding-top: 1.6rem;
+}
+body .cv-v__list .cv-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-label);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #7b2028;
+  border-bottom: 1px solid #b38a4888;
+  padding-bottom: 2px;
+}
+body .cv-v__list .cv-more[download] {
+  padding: 0.65rem 1.25rem;
+  background: linear-gradient(180deg, #86212c, #6c1620);
+  border: 1px solid #c69a52;
+  border-radius: 2px;
+  color: #ffe9b8;
+  text-decoration: none;
+  box-shadow: 0 3px 10px #3a120d22;
+  transition: transform .2s ease, background .2s ease;
+}
+body .cv-v__list .cv-more[download]:hover {
+  transform: translateY(-1px);
+  background: linear-gradient(180deg, #982734, #7a1924);
+  color: #fff4d6;
+}
+body.cv-mob .cv-v__list > li:not(:last-child) {
+  grid-template-columns: 1fr;
+  row-gap: 0.4rem;
+}
+body.cv-mob .cv-v__list > li > .cv-label,
+body.cv-mob .cv-v__list > li > .cv-p,
+body.cv-mob .cv-v__list > li > .cv-v__t,
+body.cv-mob .cv-v__list > li > .cv-v__sm {
+  grid-column: 1;
+  grid-row: auto;
+}
+
 /* Suspended folios. The scene places the end of the cord at 44.4 units. */
 body .erga-scene__link {
   --gilt: #b38a48;
@@ -1220,6 +1316,82 @@ body .erga__faq-link .icon {
   }
 }
 
+/* Home skills list: clean editorial index with Roman numerals and gilt hairlines */
+body .skills__list {
+  counter-reset: skill-roman;
+}
+body .skill {
+  counter-increment: skill-roman;
+  display: grid;
+  grid-template-columns: 2.75rem minmax(0, 1fr);
+  column-gap: clamp(0.75rem, 1.8vw, 1.5rem);
+  padding: clamp(1.75rem, 3vw, 2.35rem) 0 clamp(1.5rem, 2.6vw, 2rem);
+}
+body .skill::before {
+  content: counter(skill-roman, upper-roman);
+  grid-column: 1;
+  grid-row: 1 / 4;
+  padding-top: 0.12em;
+  font-family: Chronicle, serif;
+  font-size: clamp(1.15rem, 1.5vw, 1.45rem);
+  line-height: 1.2;
+  color: #9c7238;
+  transition: color .25s ease;
+}
+body .skill__title,
+body .skill__text,
+body .skill__link {
+  grid-column: 2;
+}
+body .skill__rule,
+body .skills__end {
+  height: 1px;
+  background: linear-gradient(90deg, #9c723899, #9c723833 78%, transparent);
+}
+body .skill__title {
+  color: #261812;
+  transition: color .25s ease, transform .25s ease;
+}
+body .skill__text {
+  color: #4a392c;
+  margin-top: 0.75rem;
+  line-height: 1.62;
+}
+body .skill__link {
+  justify-self: start;
+  margin-top: 1.15rem;
+  min-height: auto;
+  padding-bottom: 2px;
+  font-family: var(--font-label);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #7b2028;
+  border-bottom: 1px solid #b38a4870;
+}
+body .skill__link .icon {
+  transition: transform .25s ease;
+}
+@media (hover: hover) and (pointer: fine) {
+  body .skill:hover::before,
+  body .skill:hover .skill__title {
+    color: #7b2028;
+  }
+  body .skill:hover .skill__title {
+    transform: translateX(4px);
+  }
+  body .skill:hover .skill__link .icon {
+    transform: translate(3px, -2px);
+  }
+}
+@media (max-width: 540px) {
+  body .skill {
+    grid-template-columns: 2rem minmax(0, 1fr);
+    column-gap: 0.65rem;
+  }
+}
+
 /* The heading and its introduction share one column above the scroll path. */
 .hub-page .ht-head {
   height: auto;
@@ -1296,11 +1468,82 @@ body .erga__faq-link .icon {
 }
 .hub-page .ht-f02__right {
   border-inline-start: 1px solid #b38a48;
-  padding-inline-start: 1rem;
+  padding-inline-start: 1.15rem;
+}
+.hub-page .ht-proof-cap {
+  display: block;
+  margin-bottom: 0.65rem;
+  color: #7b2028;
+  font-weight: 600;
+  letter-spacing: 0.1em;
 }
 .hub-page .ht-num {
   display: block;
-  margin-top: 1rem;
+  margin-top: 1.1rem;
+  color: #795636;
+  font-weight: 600;
+}
+
+/* Contact form: illuminated parchment letter display */
+body .ep-write .ep-form {
+  margin-top: 1.75rem;
+  padding: clamp(1.75rem, 3.5vw, 2.85rem) clamp(1.4rem, 3.5vw, 2.75rem);
+  background: linear-gradient(125deg, #f5e5c3e0, #fff9edf5 50%, #f0dcbae0);
+  border: 1px solid #99703988;
+  border-radius: 2px;
+  box-shadow:
+    inset 0 0 0 5px #fcf2da,
+    inset 0 0 0 6px #b38a4844,
+    0 12px 28px #3a200918;
+}
+body .ep-sent {
+  gap: 1.65rem;
+}
+body .ep-line {
+  line-height: 2.1;
+  color: #2f1e15;
+}
+body .ep-blank input,
+body .ep-blank textarea {
+  border-bottom: 1.5px solid #9c7238aa;
+  color: #261812;
+  transition: border-color .2s ease;
+}
+body .ep-blank input:focus,
+body .ep-blank textarea:focus {
+  border-bottom-color: #7b2028;
+}
+body .ep-cap {
+  color: #8b6230;
+  letter-spacing: 0.08em;
+}
+body .ep-topics {
+  gap: 0.55rem;
+}
+body .ep-tag span {
+  background: #fff9edcc;
+  border: 1px solid #b38a4888;
+  border-radius: 2px;
+  color: #593b24;
+  transition: background-color .2s ease, color .2s ease, border-color .2s ease;
+}
+body .ep-tag span:hover {
+  border-color: #7b2028;
+  color: #7b2028;
+}
+body .ep-tag input:checked + span {
+  background: linear-gradient(180deg, #86212c, #6c1620);
+  border-color: #c69a52;
+  color: #ffe9b8;
+  box-shadow: 0 3px 10px #3a120d22;
+}
+body .ep-send {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #b38a4855;
+}
+body .ep-agree {
+  color: #59422e;
 }
 .hub-page.ht-mob .ht-tool {
   inset-block: 20% 5%;

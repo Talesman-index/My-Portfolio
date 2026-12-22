@@ -9,6 +9,7 @@ import './studies.css'
 import './ambience.css'
 import { initMusic } from './music'
 import { prepareQuest } from './questIntro'
+import { initQuestScroll } from './ink/questScroll'
 
 const root = document.getElementById('root')!
 const assets = '/ink/assets/'
@@ -87,6 +88,8 @@ async function render() {
   localize(content)
   await Promise.all(css)
   root.replaceWith(content)
+  const folio = document.querySelector<HTMLElement>('.quest-folio')
+  if (folio) initQuestScroll(folio)
   initMusic(fr)
   initBackToTop()
   const map = document.querySelector<HTMLElement>('.quest-map')

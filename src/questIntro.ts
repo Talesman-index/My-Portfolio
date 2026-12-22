@@ -11,7 +11,7 @@ export function prepareQuest(map: HTMLElement) {
     started = true
     skip?.removeEventListener('click', finish)
     document.dispatchEvent(
-      new CustomEvent('quest:start', { detail: { skipped } }),
+      new CustomEvent('quest:start', { detail: { skipped: true } }),
     )
     if (skipped) return map.remove()
     map.classList.add('quest-arrived')

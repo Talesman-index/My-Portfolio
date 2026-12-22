@@ -41,7 +41,7 @@ const disciplines = [
     art: 'compass',
     place: 'stick',
     examples: [1, 2, 3, 4],
-    lead: 'I map how people work and design the steps that take them from a question to a decision.',
+    lead: 'I trace how people actually work and define the clearest path from a problem to a decision.',
     focus: 'Workflows that fit the job',
     example:
       'A technician looking for a service record should be able to start with the equipment in front of them. In Asset IQ, scanning its QR code opens that record.',
@@ -57,7 +57,7 @@ const disciplines = [
     art: 'quill',
     place: 'brush',
     examples: [2, 5, 4, 3],
-    lead: 'I turn interviews, sketches and usability tests into interfaces for the web and mobile.',
+    lead: 'I turn field insights into intuitive flows and clickable prototypes tested before anything is built.',
     focus: 'A clear next step',
     example:
       'In eHadj, several teams work on the same application. The status needs to tell each person what has already been checked and who acts next.',
@@ -73,7 +73,7 @@ const disciplines = [
     art: 'scroll',
     place: 'paper',
     examples: [0, 7, 9, 6],
-    lead: 'I design responsive websites for creative studios, independent artists and businesses.',
+    lead: 'I design and build expressive, responsive websites tailored to each brand’s voice and rhythm.',
     focus: 'Let the work set the pace',
     example:
       'A photographer’s portfolio needs space to look. For Thobix Eclou, the viewfinder gives each image a moment of its own.',
@@ -89,7 +89,7 @@ const disciplines = [
     art: 'shield',
     place: 'stone',
     examples: [1, 2, 3, 8],
-    lead: 'I build reusable components and document their behavior so teams can ship consistent interfaces.',
+    lead: 'I organize reusable components, tokens and states so every screen stays consistent as the product grows.',
     focus: 'One vocabulary for the team',
     example:
       'When a dashboard and a mobile view show the same status, the wording, color and meaning should agree across both.',
@@ -186,6 +186,11 @@ function project(main: HTMLElement, id: CaseStudyId) {
   const headings = fr
     ? ['Le contexte', 'La conception', 'Les résultats']
     : ['The brief', 'Design decisions', 'The outcome']
+  const itinerary = el(main, '.quest-stops')
+  if (fr) itinerary.setAttribute('aria-label', 'Itinéraire de la quête')
+  itinerary.querySelectorAll('a').forEach((link, i) => {
+    link.textContent = headings[i]
+  })
   parts.forEach((part, i) => {
     part.setAttribute('data-chapter', ['I', 'II', 'III'][i])
     put(
@@ -220,9 +225,26 @@ function project(main: HTMLElement, id: CaseStudyId) {
   paragraph(2, data.insight)
   const results = document.createElement('ul')
   results.className = 'study-results'
-  for (const impact of data.impact) {
+  const leadingMetric = /^(?:(Plus de|Over) )?(\d+\s*%|\d+) (.+)$/
+  const metric = data.impact.findIndex((text) => leadingMetric.test(text))
+  const impacts = [...data.impact]
+  if (metric > 0) impacts.unshift(...impacts.splice(metric, 1))
+  for (const [index, impact] of impacts.entries()) {
     const li = document.createElement('li')
-    li.textContent = impact
+    const match = index === 0 && impact.match(leadingMetric)
+    if (match) {
+      const [, qualifier, value, description] = match
+      const number = document.createElement('strong')
+      if (qualifier) {
+        const prefix = document.createElement('small')
+        prefix.textContent = qualifier + ' '
+        number.append(prefix)
+      }
+      number.append(value.replace(' ', '\u202f'))
+      const caption = document.createElement('span')
+      caption.textContent = description
+      li.append(number, ' ', caption)
+    } else li.textContent = impact
     results.append(li)
   }
   if (results.childElementCount)

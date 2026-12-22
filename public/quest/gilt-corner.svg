@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 130">
+  <defs>
+    <linearGradient id="gold" x2=".35" y2="1">
+      <stop stop-color="#754417"/><stop offset=".18" stop-color="#ffdf94"/>
+      <stop offset=".38" stop-color="#bb803b"/><stop offset=".55" stop-color="#ffe4a1"/>
+      <stop offset=".8" stop-color="#a86424"/><stop offset="1" stop-color="#e9bf76"/>
+    </linearGradient>
+    <g id="leaf" fill="url(#gold)" stroke="#522c12" stroke-width=".65">
+      <path d="M21 12C52 3 47 21 76 12Q85 9 94 13Q83 16 74 15C46 23 46 7 21 15Z"/>
+      <path d="M33 12C41 2 50 3 58 9C49 6 49 14 33 12M41 16C60 13 58 23 70 18C54 28 52 17 41 16M62 13Q76 3 83 9Q76 8 62 13"/>
+      <path d="m96 13 6-4 17 4-17 4Z"/>
+      <circle cx="124" cy="13" r="1.8"/>
+    </g>
+  </defs>
+  <use href="#leaf"/><use href="#leaf" transform="matrix(0 1 1 0 0 0)"/>
+  <path fill="url(#gold)" stroke="#4a2713" d="M1 1H34L29 7Q37 18 29 29Q18 37 7 29L1 34Z"/>
+  <path fill="#641720" stroke="#5b3416" d="M5 5H25L29 18L21 28L9 25L5 20Z"/>
+  <g transform="translate(16 16) rotate(-45) scale(.4)" fill="url(#gold)" stroke="#9e5d20" stroke-width=".8">
+    <path d="M0-30C-15-12-2-9 0 6C2-9 15-12 0-30M-4 6C-5-13-28-18-21 1C-17-6-11-4-8 6ZM4 6C5-13 28-18 21 1C17-6 11-4 8 6ZM-3 10Q-4 17-14 19Q-5 22-3 17L0 26 3 17Q5 22 14 19Q4 17 3 10Z"/>
+    <rect x="-11" y="5" width="22" height="5" rx="2"/>
+  </g>
+</svg>

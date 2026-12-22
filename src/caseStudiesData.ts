@@ -50,10 +50,10 @@ export const caseStudiesData: Record<'en' | 'fr', Record<CaseStudyId, CaseStudyD
         { title: "Analytics Décisionnels", desc: "Rapports de dépréciation et de ROI basés sur l'usage réel." }
       ],
       impact: [
-        "Réduction de 30% des pertes d'équipements",
-        "Optimisation massive des coûts opérationnels",
+        "30 % de pertes d’équipements en moins",
+        "Baisse des coûts d’exploitation",
         "Traçabilité juridique et responsabilité individuelle",
-        "Prise de décision basée sur des données de terrain fiables"
+        "Des décisions fondées sur des données de terrain fiables"
       ],
       conclusion: "AssetIQ redéfinit la gestion matérielle en passant d'un simple listing à une véritable gouvernance opérationnelle structurée.",
       externalLink: "https://www.assetiQ.com"
@@ -101,7 +101,7 @@ export const caseStudiesData: Record<'en' | 'fr', Record<CaseStudyId, CaseStudyD
       ],
       impact: [
         "Élimination totale des erreurs de double-inscription",
-        "Réduction de 90% des dossiers rejetés pour erreur matérielle",
+        "90 % de dossiers rejetés en moins pour erreur matérielle",
         "Transparence totale sur la consommation du quota national",
         "Fluidité majeure dans la coordination entre plus de 30 agences"
       ],
@@ -144,7 +144,7 @@ export const caseStudiesData: Record<'en' | 'fr', Record<CaseStudyId, CaseStudyD
       insight: "En situation de mobilité (conduite, station-service), l'attention de l'utilisateur est divisée. L'interface doit être conçue pour être lue et actionnée en moins de 3 secondes.",
       impact: [
         "Temps de transaction divisé par 3 en station",
-        "Taux d'onboarding réussi de 92% dès la première tentative",
+        "92 % des utilisateurs terminent le parcours de prise en main dès le premier essai",
         "Adoption massive par les gestionnaires de flottes de véhicules"
       ],
       conclusion: "Vortex transforme la corvée de la station-service en un parcours digital fluide, sécurisé et extrêmement rapide.",
@@ -185,7 +185,7 @@ export const caseStudiesData: Record<'en' | 'fr', Record<CaseStudyId, CaseStudyD
       ],
       insight: "L'IA ne doit pas juste donner une réponse, elle doit expliquer son raisonnement de manière visuelle et transparente pour créer de la confiance.",
       impact: [
-        "Augmentation de 50% du taux d'engagement des utilisateurs",
+        "50 % de hausse du taux d’engagement",
         "Une lisibilité des données saluée par les bêta-testeurs",
         "Une conversion d'abonnés Premium en hausse de 35%"
       ],
@@ -317,7 +317,7 @@ export const caseStudiesData: Record<'en' | 'fr', Record<CaseStudyId, CaseStudyD
       insight: "Dans le domaine créatif, l'interface doit servir le contenu et non l'inverse. L'invisibilité du design est sa plus grande force.",
       impact: [
         "Engagement accru des producteurs sur le portfolio",
-        "Temps de lecture moyen de la bande-démo supérieur à 70%",
+        "Plus de 70 % de la bande-démo regardée en moyenne",
         "Une identité numérique forte qui se démarque dans le milieu du cinéma"
       ],
       conclusion: "Le site de Tavares allie avec succès minimalisme, esthétique premium et performance technique pour sublimer son art cinématographique.",
@@ -357,7 +357,7 @@ export const caseStudiesData: Record<'en' | 'fr', Record<CaseStudyId, CaseStudyD
       ],
       insight: "Dans l'univers du luxe et de la photographie d'art, le site web ne doit pas être un simple catalogue, mais une véritable extension sensorielle de la signature artistique du créateur.",
       impact: [
-        "Augmentation de 85% des prises de contact qualifiées pour des campagnes éditoriales et de mode",
+        "85 % de demandes qualifiées en plus pour des campagnes éditoriales et de mode",
         "Temps de session moyen multiplié par 2.4 grâce à l'atmosphère sonore immersive",
         "Rayonnement international renforcé auprès des directeurs de création en Afrique de l'Ouest et en Europe"
       ],
@@ -466,7 +466,7 @@ export const caseStudiesData: Record<'en' | 'fr', Record<CaseStudyId, CaseStudyD
       insight: "Data is only useful if it is captured by those in the field. We reduced the input flow to 3 critical actions to guarantee adoption.",
       impact: [
         "30% reduction in equipment loss",
-        "Massive optimization of operational costs",
+        "Lower operating costs",
         "Legal traceability and individual accountability",
         "Decision-making based on reliable field data"
       ],
@@ -732,7 +732,7 @@ export const caseStudiesData: Record<'en' | 'fr', Record<CaseStudyId, CaseStudyD
       insight: "In creative fields, the interface must serve the content, not the other way around. Design invisibility is its greatest strength.",
       impact: [
         "Increased engagement from production companies",
-        "Average showreel play duration exceeding 70%",
+        "Over 70% of the showreel watched on average",
         "A strong digital presence that stands out in the film industry"
       ],
       conclusion: "Tavares' website successfully combines minimalism, premium aesthetics, and technical performance to elevate his cinematic art.",
