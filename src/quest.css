@@ -114,9 +114,7 @@ body .scene-img--rock {
   visibility: hidden;
 }
 body .scene__char {
-  aspect-ratio: 1;
-  height: min(82svh, 92vw);
-  mask-image: linear-gradient(black 76%, transparent 99%);
+  display: none !important;
 }
 body .mist--hero {
   height: 51%;
@@ -1577,4 +1575,7 @@ body .ep-agree {
 .hero__lead strong {
   color: #781f29;
   font-weight: 700;
+}
+body .about-me .ink-btn {
+  margin-top: 0.4rem;
 }
